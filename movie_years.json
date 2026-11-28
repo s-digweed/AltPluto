@@ -774,6 +774,11 @@
 "t": 1795071188.692347,
 "y": null
 },
+"v5|aboutus|etungtparvilvkkekrlighedentilliveogtager": {
+"o": false,
+"t": 1795885485.206348,
+"y": null
+},
 "v5|abovesuspicion|ayoungwomandesperatelytriestoescapeaseed": {
 "o": false,
 "t": 1795453454.7688248,
@@ -3085,7 +3090,7 @@
 "y": 2022
 },
 "v5|angelandthebadman|quirtevansanallroundbadguyisnursedbackto": {
-"o": false,
+"o": true,
 "t": 1794861578.7680237,
 "y": null
 },
@@ -3612,6 +3617,11 @@
 "v5|apuestaconlamuerte2|enunactodedesesperacinvalentehaceunpacto": {
 "o": false,
 "t": 1795468829.842548,
+"y": null
+},
+"v5|apuestademuerte|unapostadoresarrastradoaunavidadeambicin": {
+"o": false,
+"t": 1795885477.3131075,
 "y": null
 },
 "v5|apuntadepistola|enunviajeatravsdelnortedenuevomxicoelshe": {
@@ -4378,6 +4388,11 @@
 "o": false,
 "t": 1795079784.1636312,
 "y": 2012
+},
+"v5|atimetodance|johnochabbyskasepareramenbestmmersigfrat": {
+"o": false,
+"t": 1795885483.5985286,
+"y": null
 },
 "v5|atimetodance|johnogabbyeriferdmedgfrahverandremenbest": {
 "o": false,
@@ -6728,6 +6743,11 @@
 "o": false,
 "t": 1795850756.4625406,
 "y": 2023
+},
+"v5|breathein|aforeignexchangestudentfelicityjonesjeop": {
+"o": false,
+"t": 1795885449.5865402,
+"y": 2013
 },
 "v5|breathless|afugitiverichardgereheadstolatotrackdown": {
 "o": false,
@@ -9339,6 +9359,11 @@
 "t": 1795123528.64362,
 "y": 2007
 },
+"v5|controltotal|shialabeoufymichellemonaghanprotagonizan": {
+"o": true,
+"t": 1795885251.0675344,
+"y": null
+},
 "v5|convictcowboy|ayounginmatekylechandlergetshimselfassig": {
 "o": false,
 "t": 1795195379.7990432,
@@ -9483,6 +9508,11 @@
 "o": false,
 "t": 1795041758.703669,
 "y": 2009
+},
+"v5|countdown|anursedownloadsanappthatpredictswhenaper": {
+"o": false,
+"t": 1795885449.5632002,
+"y": 2019
 },
 "v5|countryatheart|astrugglingcountrysingermeetsanashvilles": {
 "o": false,
@@ -15378,6 +15408,11 @@
 "o": false,
 "t": 1795525503.1097631,
 "y": 2007
+},
+"v5|epiphanyamoreperdo|umajovemlutaparacriarumrelacionamentocom": {
+"o": false,
+"t": 1795885479.566034,
+"y": 2019
 },
 "v5|episode50|thecastandcrewofaparanormalthemedtvshowh": {
 "o": false,
@@ -24154,6 +24189,11 @@
 "t": 1795849256.2046425,
 "y": null
 },
+"v5|lahijadeungallero|unhacendadodespidealcapatazelcuallehaayu": {
+"o": false,
+"t": 1795885477.334897,
+"y": null
+},
 "v5|lahijaequivocada|cuandolahijaquedioenadopcinreaparecekate": {
 "o": false,
 "t": 1794970572.8046849,
@@ -26724,6 +26764,11 @@
 "t": 1795180469.24828,
 "y": 2016
 },
+"v5|losmurcilagos|leonardomoncadaensucaminoasanmiguelsetop": {
+"o": false,
+"t": 1795885477.357217,
+"y": null
+},
 "v5|losojosdeldragon|hongusasuvisinmoralysushabilidadesparape": {
 "o": false,
 "t": 1795553313.0777225,
@@ -27052,6 +27097,11 @@
 "v5|loveslastresort|etterhadatetitirharchloeskjresteericenni": {
 "o": false,
 "t": 1795159567.7638776,
+"y": null
+},
+"v5|loveslastresort|unadonnaincontracasualmenteilsuoexelasua": {
+"o": false,
+"t": 1795885476.1283548,
 "y": null
 },
 "v5|lovessecondchance|whenroseapassionatefashionstylistinher30": {
@@ -30884,6 +30934,11 @@
 "t": 1794903235.1832652,
 "y": 2019
 },
+"v5|northandsouthdieschlachtbeinewmarket|imbrgerkriegdervereinigtenstaatenimmai18": {
+"o": false,
+"t": 1795885473.2461944,
+"y": null
+},
 "v5|northhollywood|akidmustdecidebetweenchoosingthefuturehi": {
 "o": false,
 "t": 1795532662.5252507,
@@ -32778,6 +32833,11 @@
 "o": false,
 "t": 1795389746.2346425,
 "y": null
+},
+"v5|pannisporchi|lafamigliarazzipossiedeunafabbricadidolc": {
+"o": false,
+"t": 1795885476.1409416,
+"y": 1999
 },
 "v5|pantsonfire|fifteenyearoldjackparkeruseswhiteliestog": {
 "o": false,
@@ -35648,6 +35708,11 @@
 "o": true,
 "t": 1795878539.672002,
 "y": null
+},
+"v5|robocop3|inthissecondsequeltothe1987hitrobocoplea": {
+"o": false,
+"t": 1795885449.6039107,
+"y": 1993
 },
 "v5|robocoptheseriesdaytime|robocopisbacktobringjusticetodeltacitywh": {
 "o": false,
@@ -38778,6 +38843,11 @@
 "o": false,
 "t": 1794861395.4841676,
 "y": 2012
+},
+"v5|stepfatheriimakeroomfordaddy|afterescapinganasylumthestepfatherposesa": {
+"o": true,
+"t": 1795885250.9906397,
+"y": 1989
 },
 "v5|stephanie|afteramysteriousglobalcatastropheayoungg": {
 "o": false,
@@ -45079,6 +45149,11 @@
 "t": 1794861582.3474874,
 "y": 2010
 },
+"v5|traders|unemprendedorqueestpasandoporunamalarach": {
+"o": false,
+"t": 1795885477.25926,
+"y": null
+},
 "v5|tradingpaintoltrelaleggenda|camfigliodisammunroejohntravoltalasciala": {
 "o": false,
 "t": 1795116024.045813,
@@ -48843,6 +48918,11 @@
 "o": false,
 "t": 1795166642.693293,
 "y": 1996
+},
+"v5|wishupon|ateenagegirldiscoversaboxthatcarriesmagi": {
+"o": false,
+"t": 1795885449.658357,
+"y": 2017
 },
 "v5|witchesofoz|dorothygaleesunachicaqueescribecuentosba": {
 "o": false,
