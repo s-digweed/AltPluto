@@ -2544,6 +2544,11 @@
 "t": 1793971890.3616953,
 "y": null
 },
+"v5|altimaviagem|umaconfusofatdicaemumvoodenovayorkparaai": {
+"o": false,
+"t": 1795971967.3741753,
+"y": 2019
+},
 "v5|altimavtima|depoisqueumajovemtestemunhaumataquedamfi": {
 "o": false,
 "t": 1794970597.362986,
@@ -7629,6 +7634,11 @@
 "t": 1795929940.6656926,
 "y": 1974
 },
+"v5|capulinacontralosvampiros|vampirosagresivosamenazanacapulinahastaq": {
+"o": false,
+"t": 1795971964.1527998,
+"y": 1971
+},
 "v5|capulinacorazndelen|capulinaaccidentalmenteadoptaunlendeunat": {
 "o": false,
 "t": 1794509552.35472,
@@ -9924,6 +9934,11 @@
 "t": 1794812907.494669,
 "y": null
 },
+"v5|crimesandmisdemeanors|anesteemedophthalmologistmartinlandaucon": {
+"o": false,
+"t": 1795971925.9891129,
+"y": 1989
+},
 "v5|crimescruzados|ascomplicaessurgemduranteumasituaoperigo": {
 "o": false,
 "t": 1795259059.5189142,
@@ -9972,6 +9987,11 @@
 "v5|criminal|hopingtostopadiabolicalplottheciaimplant": {
 "o": false,
 "t": 1794156531.2495613,
+"y": 2016
+},
+"v5|criminal|inalastditchefforttostopadiabolicalplota": {
+"o": false,
+"t": 1795971925.7302995,
 "y": 2016
 },
 "v5|crimsontide|theussalabamareceivesanunconfirmedordert": {
@@ -22154,6 +22174,11 @@
 "t": 1794903998.6129336,
 "y": 1985
 },
+"v5|invasoalienassassinosdoespao|emumdianormalcincoamigossaemparabebernoi": {
+"o": false,
+"t": 1795971967.2050936,
+"y": null
+},
 "v5|inventingthechristmasprince|shelbyisabouttoquitherjobasarocketengine": {
 "o": false,
 "t": 1795071042.4211004,
@@ -23189,6 +23214,11 @@
 "t": 1795863654.1397388,
 "y": null
 },
+"v5|juegosdepatriota|jackryanseveenvueltoenunatentadoterroris": {
+"o": true,
+"t": 1795971652.8743024,
+"y": null
+},
 "v5|jugandoconfuego|cuandoelbomberojakecarsonjohncenaysuequi": {
 "o": true,
 "t": 1795532453.3561976,
@@ -23293,6 +23323,11 @@
 "o": false,
 "t": 1794970550.9608996,
 "y": null
+},
+"v5|jurassicattack|aftersurvivingacrashlandingsoldiersgarys": {
+"o": false,
+"t": 1795971925.84017,
+"y": 2013
 },
 "v5|jurassicexpedition|afteradeepspaceexplorationvesseldiscover": {
 "o": true,
@@ -25464,6 +25499,11 @@
 "t": 1795041761.4377236,
 "y": null
 },
+"v5|lasaventurasdepolloyfrijol|dosamigoselpolloyelfrijolsalenhuyendopor": {
+"o": false,
+"t": 1795971964.0952587,
+"y": null
+},
 "v5|lascariosas|lauralolaycarmensontresmujeresmuyguapasy": {
 "o": false,
 "t": 1795137802.8069043,
@@ -27559,6 +27599,11 @@
 "t": 1794970565.1909537,
 "y": 2010
 },
+"v5|loveatdaisyhills|unadonnadevelavorareconilsuoexfidanzatop": {
+"o": false,
+"t": 1795971962.7496743,
+"y": null
+},
 "v5|loveatfirstbark|unagiovanedesignerdeterminataapreilsuocu": {
 "o": false,
 "t": 1795771557.8807104,
@@ -28223,6 +28268,11 @@
 "o": false,
 "t": 1795071171.055014,
 "y": null
+},
+"v5|malonepuxandoogatilho|investigadorparticularperseguidoporgangs": {
+"o": false,
+"t": 1795971967.3227756,
+"y": 2009
 },
 "v5|mamamaeschristmas|tosaveherfamilyhomebeforechristmasawoman": {
 "o": true,
@@ -32219,6 +32269,11 @@
 "t": 1795296200.050803,
 "y": 2015
 },
+"v5|ogarotodeouro|umgarotobemhumoradodescobreumpardecalasm": {
+"o": false,
+"t": 1795971967.1113684,
+"y": 2014
+},
 "v5|ogarotoformiga2avinganadafriavermelha|antboydesfrutadeumaondadepopularidadeaps": {
 "o": false,
 "t": 1793863223.3380344,
@@ -32958,6 +33013,11 @@
 "o": false,
 "t": 1795195593.0614593,
 "y": 2010
+},
+"v5|orgulhoepreconceito|aaspiranteaescritoraelizabethbennetsecon": {
+"o": false,
+"t": 1795971967.2517982,
+"y": null
 },
 "v5|orgulho|baseadonahistriarealdejimellisumjovemuni": {
 "o": false,
@@ -45693,6 +45753,11 @@
 "o": false,
 "t": 1794904287.8480766,
 "y": 2021
+},
+"v5|tierradepolicias|eldirectordefordvsferrarijuntaaunelencod": {
+"o": false,
+"t": 1795971964.2091238,
+"y": null
 },
 "v5|tierradesueos|unjovenseencuentraenundilemacuandodescub": {
 "o": true,
