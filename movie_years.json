@@ -12974,6 +12974,11 @@
 "t": 1795013419.7974849,
 "y": 1960
 },
+"v5|doslocosenescena|duranteelensayodeunaobradeteatrounactorp": {
+"o": false,
+"t": 1796015412.65427,
+"y": 1960
+},
 "v5|dottoreassassinoilcasodiharoldshipman|ildocumentarioraccontaglispaventosicrimi": {
 "o": false,
 "t": 1795093888.3576372,
@@ -16168,6 +16173,11 @@
 "o": false,
 "t": 1794070758.2519612,
 "y": null
+},
+"v5|escritoemsangue|depoisqueseuparceiropetercoyotecondenado": {
+"o": false,
+"t": 1796015416.5182867,
+"y": 2003
 },
 "v5|escuadron201|manuelesunjovenqueseenlistaenelejrcitode": {
 "o": false,
@@ -19447,6 +19457,11 @@
 "v5|halolegends|theuniverseofthehalovideogameseriesisexp": {
 "o": false,
 "t": 1795151076.9059427,
+"y": null
+},
+"v5|halothefallofreach|animatedseriesadaptedfromtheoriginalbook": {
+"o": false,
+"t": 1796015406.1941407,
 "y": null
 },
 "v5|hamburgerhillcollina937|vietnam1969collina93710giornoil70deisold": {
@@ -23260,7 +23275,7 @@
 "y": null
 },
 "v5|johngrishamselpoderdelajusticia|mattdamonesrudybaylorunabogadonovatosupe": {
-"o": false,
+"o": true,
 "t": 1794970565.4700046,
 "y": null
 },
@@ -25824,6 +25839,11 @@
 "t": 1795670777.0288532,
 "y": null
 },
+"v5|lasemilladeltamarindo|traslamuertedesumaridounamujersesientecu": {
+"o": false,
+"t": 1796015409.3050425,
+"y": 1974
+},
 "v5|lasenalelbalneario|enunviajeporcarreteranicydosamigossonatr": {
 "o": false,
 "t": 1795303514.730933,
@@ -27629,6 +27649,11 @@
 "t": 1793971880.3305526,
 "y": null
 },
+"v5|loshijosdelamaldad|enuncondadodominadodondeuntipocontrolane": {
+"o": false,
+"t": 1796015412.6295629,
+"y": null
+},
 "v5|loshijosdeldiablo|adamyclareunmatrimonioconunbebsetraslada": {
 "o": false,
 "t": 1795324996.4618745,
@@ -28162,6 +28187,11 @@
 "v5|luckynumberslevin|acaseofmistakenidentitylandsslevininthem": {
 "o": false,
 "t": 1794257637.645684,
+"y": 2006
+},
+"v5|luckynumberslevin|aconflictbetweenblackandjewishgangstersi": {
+"o": false,
+"t": 1796015351.4941118,
 "y": 2006
 },
 "v5|luckynumberslevin|nrenpersonfrlorarsinidentitetrkarslevinh": {
@@ -46594,6 +46624,11 @@
 "t": 1794943170.8655994,
 "y": 2016
 },
+"v5|toocloseforchristmas|nrhayleytackarjatilleninbjudanatttillbri": {
+"o": false,
+"t": 1796015423.061087,
+"y": 2020
+},
 "v5|topgunnerdangerzone|desavionsdechasseamricainssontattaquspar": {
 "o": false,
 "t": 1794943167.516384,
@@ -47419,6 +47454,11 @@
 "t": 1795143957.3435216,
 "y": 1992
 },
+"v5|twistersdienachtderwirbelstrme|diebewohnereinerkleinenstadtwerdenvonein": {
+"o": false,
+"t": 1796015406.1696892,
+"y": 1996
+},
 "v5|twist|trasunencuentrocercanoconlaleyolivertwis": {
 "o": false,
 "t": 1793971870.6178913,
@@ -47743,6 +47783,11 @@
 "o": false,
 "t": 1795325004.917784,
 "y": 2015
+},
+"v5|umsantovizinho|vincentumbbadoendividadoqueconcordaemcui": {
+"o": false,
+"t": 1796015416.4589949,
+"y": 2014
 },
 "v5|umtimeespecial|baseadonolivrothelegendofmickeytusslerof": {
 "o": false,
@@ -49778,6 +49823,11 @@
 "o": false,
 "t": 1795180479.0501816,
 "y": null
+},
+"v5|wakeoftheredwitch|inthe1800saneastindiesshippingtycoonandt": {
+"o": false,
+"t": 1796014854.4282084,
+"y": 1948
 },
 "v5|walkingtall2004|chrisvaughnaretiredsoldierwhoreturnstohi": {
 "o": true,
