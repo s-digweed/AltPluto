@@ -80,6 +80,14 @@
   }
  },
  "2026-11-30": {
+  "de": {
+   "added": [],
+   "removed": [
+    "MODUS Super Series - Deutsche Woche",
+    "CouchZone – The Pluto TV Darts Watch Party"
+   ],
+   "renamed": []
+  },
   "dk": {
    "added": [],
    "removed": [
@@ -87,6 +95,13 @@
     "Top Gear Challenge",
     "Top Gear Road Trips"
    ],
+   "renamed": []
+  },
+  "es": {
+   "added": [
+    "El último tema"
+   ],
+   "removed": [],
    "renamed": []
   },
   "fr": {
