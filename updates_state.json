@@ -94,7 +94,8 @@
    ],
    "removed": [
     "MODUS Super Series - Deutsche Woche",
-    "CouchZone – The Pluto TV Darts Watch Party"
+    "CouchZone – The Pluto TV Darts Watch Party",
+    "Star Trek: The Original Series"
    ],
    "renamed": []
   },
@@ -159,6 +160,13 @@
     "Mona The Vampire",
     "The Raccoons",
     "Northern Exposure"
+   ],
+   "renamed": []
+  },
+  "us": {
+   "added": [],
+   "removed": [
+    "GrowthDay Network"
    ],
    "renamed": []
   }
