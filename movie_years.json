@@ -4799,6 +4799,11 @@
 "t": 1795011850.7033691,
 "y": 1999
 },
+"v5|autobahnraser|einegruppeanautobahnrasernmachtsichzurau": {
+"o": false,
+"t": 1796029829.911859,
+"y": 2004
+},
 "v5|autodestruccin|autodestruccinesunaversindeunmundofuturo": {
 "o": false,
 "t": 1795389727.27674,
@@ -10719,6 +10724,11 @@
 "t": 1794333972.6456833,
 "y": 2015
 },
+"v5|dasknigsspiel|typischer7jhrigerjoshistzuflligeinschach": {
+"o": false,
+"t": 1796029830.0129213,
+"y": null
+},
 "v5|daskomplottverrataufhchsterebene|whrendeinesprsidentschaftstreffensinchil": {
 "o": false,
 "t": 1795375542.8792105,
@@ -13009,6 +13019,11 @@
 "t": 1796022842.7048852,
 "y": 1966
 },
+"v5|dospintorespintorescos|mientrasrealizabanuntrabajodepinturaenun": {
+"o": false,
+"t": 1796029844.8067782,
+"y": 1967
+},
 "v5|dottoreassassinoilcasodiharoldshipman|ildocumentarioraccontaglispaventosicrimi": {
 "o": false,
 "t": 1795093888.3576372,
@@ -14117,6 +14132,11 @@
 "v5|elcaminocorrecto|arturounjovendelaciudaddeelverdebonaoenl": {
 "o": false,
 "t": 1795013419.5968125,
+"y": null
+},
+"v5|elcaminodelosespantos|capulinamanejauncamindeturismosepierdeen": {
+"o": false,
+"t": 1796029844.9913712,
 "y": null
 },
 "v5|elcamino|davidyeduardomontalvodoshermanosquealser": {
@@ -20922,6 +20942,11 @@
 "v5|howtomakelovelikeanenglishman|awomanstartstofallinlovewithasuccessfulc": {
 "o": true,
 "t": 1794469260.2345648,
+"y": null
+},
+"v5|howtopleaseawoman|ginaestfrustradaacabadeperdersutrabajoyv": {
+"o": false,
+"t": 1796029837.2840912,
 "y": null
 },
 "v5|hrvarderikkeensomlo|portrtafenungarbejdslsmandbodilvindendej": {
@@ -27844,6 +27869,11 @@
 "t": 1796022842.6548493,
 "y": null
 },
+"v5|losprimosrivales|dosprimoslosdosvivenalladodelpeligrounoe": {
+"o": false,
+"t": 1796029844.7328913,
+"y": null
+},
 "v5|losprximostresdas|unmatrimonioessacudidocuandoellaesacusad": {
 "o": false,
 "t": 1794623072.2720222,
@@ -27923,6 +27953,11 @@
 "o": false,
 "t": 1795129510.8957348,
 "y": 1971
+},
+"v5|lostresgallosmichoacanos|tresmichoacanosarriesgansusvidasporentra": {
+"o": false,
+"t": 1796029844.912912,
+"y": null
 },
 "v5|lostresmosqueteros|dartagnanjuntocontresexlegendariosmosque": {
 "o": false,
@@ -37734,6 +37769,11 @@
 "t": 1795432805.6757784,
 "y": null
 },
+"v5|saindodoarmrio|osalunosdoltimoanodoensinomdiomichaelema": {
+"o": false,
+"t": 1796029853.781446,
+"y": 2014
+},
 "v5|saintange|strangeeventshauntapregnantwomanvirginie": {
 "o": false,
 "t": 1794032344.3103416,
@@ -42298,6 +42338,11 @@
 "o": false,
 "t": 1794296077.15242,
 "y": 1977
+},
+"v5|thecaseforchristmas|alawyerfindshimselfdefendingsantaclausin": {
+"o": true,
+"t": 1796029523.9817705,
+"y": 2011
 },
 "v5|thecasesofmysterylane|birdieandaldencasefindawaytokeepthemyste": {
 "o": false,
@@ -47778,6 +47823,11 @@
 "o": false,
 "t": 1795041765.8054543,
 "y": 2013
+},
+"v5|umcolgiomuitomaluco|emumaescolasecundriaondeousodedrogasaume": {
+"o": false,
+"t": 1796029853.6718705,
+"y": 2010
 },
 "v5|umcontodesereia|ajovemryansemudaparaumapacatacidadepesqu": {
 "o": false,

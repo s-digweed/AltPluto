@@ -78,5 +78,58 @@
    ],
    "renamed": []
   }
+ },
+ "2026-11-30": {
+  "dk": {
+   "added": [],
+   "removed": [
+    "Top Gear Classics",
+    "Top Gear Challenge",
+    "Top Gear Road Trips"
+   ],
+   "renamed": []
+  },
+  "fr": {
+   "added": [],
+   "removed": [
+    "Incroyables Transformations",
+    "Zone Interdite",
+    "Les Marseillais",
+    "Turbo",
+    "Enquêtes Criminelles"
+   ],
+   "renamed": []
+  },
+  "no": {
+   "added": [],
+   "removed": [
+    "Top Gear Classics",
+    "Top Gear Road Trips",
+    "Top Gear Challenge"
+   ],
+   "renamed": []
+  },
+  "se": {
+   "added": [],
+   "removed": [
+    "Top Gear Classics",
+    "Top Gear Challenge",
+    "Top Gear Road Trips",
+    "Paradise Hotel: Ny säsong"
+   ],
+   "renamed": []
+  },
+  "uk": {
+   "added": [
+    "Pluto TV Sports",
+    "Little House on the Prairie"
+   ],
+   "removed": [
+    "Mona The Vampire",
+    "The Raccoons",
+    "Northern Exposure"
+   ],
+   "renamed": []
+  }
  }
 }
