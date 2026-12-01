@@ -253,6 +253,15 @@
    ],
    "removed": [],
    "renamed": []
+  },
+  "us": {
+   "added": [
+    "CBS News Pittsburgh"
+   ],
+   "removed": [
+    "CBS News Texas"
+   ],
+   "renamed": []
   }
  }
 }
