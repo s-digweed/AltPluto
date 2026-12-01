@@ -140,5 +140,68 @@
    ],
    "renamed": []
   }
+ },
+ "2026-12-01": {
+  "de": {
+   "added": [
+    "The Last Flight",
+    "Star Trek: Deep Space Nine"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "dk": {
+   "added": [
+    "BBC Earth",
+    "BBC Lifestyle"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "es": {
+   "added": [
+    "Doctor Who Christmas",
+    "Pluto TV Cine Navideño"
+   ],
+   "removed": [
+    "El último tema"
+   ],
+   "renamed": []
+  },
+  "fr": {
+   "added": [],
+   "removed": [
+    "Ciné Star Trek by Pluto TV"
+   ],
+   "renamed": []
+  },
+  "it": {
+   "added": [
+    "Pluto TV Festive Fireplace"
+   ],
+   "removed": [],
+   "renamed": [
+    [
+     "Pluto TV Fireplace",
+     "Pluto TV Crackling  Fireplace"
+    ]
+   ]
+  },
+  "no": {
+   "added": [
+    "BBC Lifestyle",
+    "BBC Earth"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "se": {
+   "added": [
+    "BBC Earth",
+    "BBC Lifestyle"
+   ],
+   "removed": [],
+   "renamed": []
+  }
  }
 }
