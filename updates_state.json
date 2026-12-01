@@ -166,7 +166,14 @@
     "Little House on the Prairie",
     "Murder, She Wrote"
    ],
-   "removed": [],
+   "removed": [
+    "The Lone Ranger",
+    "Murder, She Wrote",
+    "Pluto TV Advent Calendar",
+    "Universal Crime",
+    "Little House on the Prairie",
+    "Universal Action"
+   ],
    "renamed": []
   },
   "cl": {
@@ -205,7 +212,14 @@
    "renamed": []
   },
   "fr": {
-   "added": [],
+   "added": [
+    "Turbo",
+    "Incroyables Transformations",
+    "Les Marseillais",
+    "Zone Interdite",
+    "Enquêtes Criminelles",
+    "Ciné Star Trek by Pluto TV"
+   ],
    "removed": [
     "Ciné Star Trek by Pluto TV"
    ],
@@ -256,10 +270,13 @@
   },
   "us": {
    "added": [
-    "CBS News Pittsburgh"
+    "CBS News Pittsburgh",
+    "Pluto TV Mystery Drama"
    ],
    "removed": [
-    "CBS News Texas"
+    "CBS News Texas",
+    "Pluto TV ROCKY + Creed",
+    "Ebony TV Drama"
    ],
    "renamed": []
   }
