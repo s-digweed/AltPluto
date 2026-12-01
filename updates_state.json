@@ -179,11 +179,17 @@
    "added": [
     "Pluto TV Festive Fireplace"
    ],
-   "removed": [],
+   "removed": [
+    "Pluto TV Festive Fireplace"
+   ],
    "renamed": [
     [
      "Pluto TV Fireplace",
      "Pluto TV Crackling  Fireplace"
+    ],
+    [
+     "Pluto TV Crackling  Fireplace",
+     "Pluto TV Fireplace"
     ]
    ]
   },
