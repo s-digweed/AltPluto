@@ -142,6 +142,42 @@
   }
  },
  "2026-12-01": {
+  "ar": {
+   "added": [
+    "Dora, La Exploradora"
+   ],
+   "removed": [
+    "Motorvision TV"
+   ],
+   "renamed": []
+  },
+  "br": {
+   "added": [
+    "Todo Mundo Odeia o Chris"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "ca": {
+   "added": [
+    "Universal Crime",
+    "Universal Action",
+    "The Lone Ranger",
+    "Little House on the Prairie",
+    "Murder, She Wrote"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "cl": {
+   "added": [
+    "Dora, La Exploradora"
+   ],
+   "removed": [
+    "Motorvision TV"
+   ],
+   "renamed": []
+  },
   "de": {
    "added": [
     "The Last Flight",
@@ -192,6 +228,15 @@
      "Pluto TV Fireplace"
     ]
    ]
+  },
+  "mx": {
+   "added": [
+    "Dora, La Exploradora"
+   ],
+   "removed": [
+    "Motorvision TV"
+   ],
+   "renamed": []
   },
   "no": {
    "added": [

@@ -10139,6 +10139,11 @@
 "t": 1795071180.4299312,
 "y": 1985
 },
+"v5|corazndenavidad|mattunchicode15aossufreunataquealcorazmi": {
+"o": false,
+"t": 1796130602.263635,
+"y": 2012
+},
 "v5|coraznsilencioso|tresgeneracionesdeunafamiliaserenenunfin": {
 "o": false,
 "t": 1794904287.4636827,
@@ -11524,6 +11529,11 @@
 "t": 1795561493.939126,
 "y": 2008
 },
+"v5|deixadosparatrsmundoemguerra|opresidentedoseuapedeaumjornalistaeseuss": {
+"o": false,
+"t": 1796130609.4850712,
+"y": null
+},
 "v5|dejavu|treshermanosviajanaunrodeoregnparaesparc": {
 "o": false,
 "t": 1795071162.151086,
@@ -12488,6 +12498,11 @@
 "o": false,
 "t": 1794333977.6087651,
 "y": null
+},
+"v5|diaryofamadblackwoman|awomanmustputherlifebacktogetherafterher": {
+"o": false,
+"t": 1796130056.252317,
+"y": 2005
 },
 "v5|diaryofanudist|areporterinfiltratesanudistcampforastory": {
 "o": false,
@@ -22364,6 +22379,11 @@
 "t": 1794970536.9983044,
 "y": null
 },
+"v5|immerrgermitdenpaukern|hanswernergelingtesseinenfreundpeterhart": {
+"o": false,
+"t": 1796130599.1203895,
+"y": 1968
+},
 "v5|immerrgermithochwrden|derortspfarrerundderunternehmerthomasspr": {
 "o": false,
 "t": 1793828767.5810027,
@@ -23683,6 +23703,11 @@
 "o": false,
 "t": 1795231301.850321,
 "y": 2022
+},
+"v5|jeffdernochzuhauselebt|ein30jhrigerfaulenzerfindetseinewahrebes": {
+"o": false,
+"t": 1796130599.0815911,
+"y": 2012
 },
 "v5|jeghedderstadignobody|dencharmerendeogdovnesvindlerjoethanksog": {
 "o": false,
@@ -31559,6 +31584,11 @@
 "t": 1795295888.5685434,
 "y": 2015
 },
+"v5|morteimediata|mesmoassombradoporseusdemniosinternosepo": {
+"o": false,
+"t": 1796130609.4100146,
+"y": 2017
+},
 "v5|mortosvivos|umxerifedeveresgatarumafamliadistantedeu": {
 "o": false,
 "t": 1795483450.0176692,
@@ -32393,6 +32423,11 @@
 "o": false,
 "t": 1795013416.568391,
 "y": null
+},
+"v5|navidaddecorazn|cuandojennyunaenfermeradeunhospitaldeneo": {
+"o": false,
+"t": 1796130602.177085,
+"y": 2016
 },
 "v5|navidaddeensueo|alheredarelcriaderoderbolesdenavidaddesu": {
 "o": false,
@@ -34230,7 +34265,7 @@
 "y": null
 },
 "v5|operacinoverlord|nadapuedeprepararteparaelcaosalucinanted": {
-"o": false,
+"o": true,
 "t": 1794970571.8460743,
 "y": null
 },
@@ -34438,6 +34473,11 @@
 "o": false,
 "t": 1795041768.1217408,
 "y": 2020
+},
+"v5|orsai|rafaeleselhermanomayordeunafamiliamuyuni": {
+"o": false,
+"t": 1796130611.4905622,
+"y": 2019
 },
 "v5|os800|em1937oitocentossoldadoschineseslutamsob": {
 "o": false,
@@ -35089,6 +35129,11 @@
 "t": 1795137499.349091,
 "y": 2014
 },
+"v5|papainoelecia|papainoelprecisacorrerembuscaderemdiopar": {
+"o": false,
+"t": 1796130609.5103204,
+"y": null
+},
 "v5|papainoelsavessas2|ogananciosowillievivecomdioebasedewhisky": {
 "o": false,
 "t": 1794970591.5361886,
@@ -35147,6 +35192,11 @@
 "v5|paranormalactivity2|nrettparvlkomnarennyfddbebisisitthembrja": {
 "o": false,
 "t": 1795041779.1954107,
+"y": null
+},
+"v5|parasemprenuncamais|umromancedramticoqueapresentaasubmissoem": {
+"o": false,
+"t": 1796130609.4494996,
 "y": null
 },
 "v5|paraso|nainvestigaopolicialdeumacenadocrimebrut": {
@@ -41119,6 +41169,11 @@
 "t": 1795159540.1923218,
 "y": 2017
 },
+"v5|stanandollie|alreadylegendsby1953belovedcomedyduostan": {
+"o": false,
+"t": 1796130542.5553675,
+"y": 2018
+},
 "v5|standupguys|apairofagingstickupmentrytogettheoldgang": {
 "o": false,
 "t": 1794119125.074516,
@@ -42393,6 +42448,11 @@
 "o": false,
 "t": 1795180482.0773063,
 "y": null
+},
+"v5|teacherspet|clarkgableplaysjimgannonaschoolofhardkno": {
+"o": true,
+"t": 1796130056.2258503,
+"y": 1958
 },
 "v5|teachingmrstingle|leighannskatieholmesdrmmeometlegatdelgge": {
 "o": false,
@@ -49727,6 +49787,11 @@
 "v5|undespertarglorioso|unpresentadordelaviejaescuelarenunciaasu": {
 "o": true,
 "t": 1795078860.3776314,
+"y": null
+},
+"v5|undetectivesueltoenhollywood|laspapasquemanenestacomediaaccinderitmov": {
+"o": true,
+"t": 1796130056.39933,
 "y": null
 },
 "v5|undewigknallendieruber|nikolausistesleidstndigverspottetzuwerde": {
