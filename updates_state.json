@@ -284,6 +284,13 @@
    ],
    "renamed": []
   },
+  "br": {
+   "added": [],
+   "removed": [
+    "Todo Mundo Odeia o Chris"
+   ],
+   "renamed": []
+  },
   "de": {
    "added": [
     "MODUS Super Series - Deutsche Woche",
@@ -305,11 +312,16 @@
    "added": [
     "Top Gear Road Trips",
     "Top Gear Challenge",
-    "Top Gear Classics"
+    "Top Gear Classics",
+    "BBC Earth",
+    "BBC Lifestyle"
    ],
    "removed": [
     "BBC Earth",
-    "BBC Lifestyle"
+    "BBC Lifestyle",
+    "Top Gear Road Trips",
+    "Top Gear Classics",
+    "Top Gear Challenge"
    ],
    "renamed": []
   },
@@ -350,11 +362,17 @@
     "Paradise Hotel: Ny säsong",
     "Top Gear Classics",
     "Top Gear Challenge",
-    "Top Gear Road Trips"
+    "Top Gear Road Trips",
+    "BBC Lifestyle",
+    "BBC Earth"
    ],
    "removed": [
     "BBC Earth",
-    "BBC Lifestyle"
+    "BBC Lifestyle",
+    "Paradise Hotel: Ny säsong",
+    "Top Gear Classics",
+    "Top Gear Road Trips",
+    "Top Gear Challenge"
    ],
    "renamed": []
   },
