@@ -288,11 +288,16 @@
    "added": [
     "MODUS Super Series - Deutsche Woche",
     "CouchZone – The Pluto TV Darts Watch Party",
-    "Star Trek: The Original Series"
+    "Star Trek: The Original Series",
+    "Star Trek: Deep Space Nine",
+    "The Last Flight"
    ],
    "removed": [
     "Star Trek: Deep Space Nine",
-    "The Last Flight"
+    "The Last Flight",
+    "Star Trek: The Original Series",
+    "CouchZone – The Pluto TV Darts Watch Party",
+    "MODUS Super Series - Deutsche Woche"
    ],
    "renamed": []
   },
