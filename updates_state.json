@@ -307,10 +307,12 @@
   },
   "mx": {
    "added": [
-    "Motorvision TV"
+    "Motorvision TV",
+    "Dora, La Exploradora"
    ],
    "removed": [
-    "Dora, La Exploradora"
+    "Dora, La Exploradora",
+    "Motorvision TV"
    ],
    "renamed": []
   },
@@ -318,11 +320,16 @@
    "added": [
     "Mona The Vampire",
     "Northern Exposure",
-    "The Raccoons"
+    "The Raccoons",
+    "Little House on the Prairie",
+    "Pluto TV Sports"
    ],
    "removed": [
     "Pluto TV Sports",
-    "Little House on the Prairie"
+    "Little House on the Prairie",
+    "The Raccoons",
+    "Mona The Vampire",
+    "Northern Exposure"
    ],
    "renamed": []
   }
