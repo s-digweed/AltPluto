@@ -275,10 +275,26 @@
  "2026-12-02": {
   "ar": {
    "added": [
-    "Motorvision TV"
+    "Motorvision TV",
+    "Dora, La Exploradora"
    ],
    "removed": [
-    "Dora, La Exploradora"
+    "Dora, La Exploradora",
+    "Motorvision TV"
+   ],
+   "renamed": []
+  },
+  "fr": {
+   "added": [
+    "Les Marseillais",
+    "Ciné Star Trek by Pluto TV",
+    "Zone Interdite",
+    "Incroyables Transformations",
+    "Enquêtes Criminelles",
+    "Turbo"
+   ],
+   "removed": [
+    "Sœur Thérèse.com"
    ],
    "renamed": []
   }
