@@ -1,20 +1,4 @@
 {
- "2026-11-25": {
-  "dk": {
-   "added": [
-    "Masterchef Jul"
-   ],
-   "removed": [],
-   "renamed": []
-  },
-  "us": {
-   "added": [
-    "Paw Patrol Holiday Fireplace"
-   ],
-   "removed": [],
-   "renamed": []
-  }
- },
  "2026-11-26": {
   "fr": {
    "added": [],
@@ -284,6 +268,17 @@
     "CBS News Texas",
     "Pluto TV ROCKY + Creed",
     "Ebony TV Drama"
+   ],
+   "renamed": []
+  }
+ },
+ "2026-12-02": {
+  "ar": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
    ],
    "renamed": []
   }
