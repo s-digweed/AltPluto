@@ -304,6 +304,27 @@
     "Enquêtes Criminelles"
    ],
    "renamed": []
+  },
+  "mx": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
+   ],
+   "renamed": []
+  },
+  "uk": {
+   "added": [
+    "Mona The Vampire",
+    "Northern Exposure",
+    "The Raccoons"
+   ],
+   "removed": [
+    "Pluto TV Sports",
+    "Little House on the Prairie"
+   ],
+   "renamed": []
   }
  }
 }
