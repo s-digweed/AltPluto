@@ -388,6 +388,27 @@
   }
  },
  "2026-12-03": {
+  "ar": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
+   ],
+   "renamed": []
+  },
+  "ca": {
+   "added": [],
+   "removed": [
+    "Universal Crime",
+    "Little House on the Prairie",
+    "Universal Action",
+    "Pluto TV Advent Calendar",
+    "The Lone Ranger",
+    "Murder, She Wrote"
+   ],
+   "renamed": []
+  },
   "cl": {
    "added": [
     "Motorvision TV",
@@ -454,11 +475,17 @@
     "Top Gear Classics",
     "Paradise Hotel: Ny säsong",
     "Top Gear Challenge",
-    "Top Gear Road Trips"
+    "Top Gear Road Trips",
+    "BBC Lifestyle",
+    "BBC Earth"
    ],
    "removed": [
     "BBC Earth",
-    "BBC Lifestyle"
+    "BBC Lifestyle",
+    "Top Gear Classics",
+    "Top Gear Road Trips",
+    "Top Gear Challenge",
+    "Paradise Hotel: Ny säsong"
    ],
    "renamed": []
   },
