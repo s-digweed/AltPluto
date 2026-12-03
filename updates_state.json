@@ -388,6 +388,14 @@
   }
  },
  "2026-12-03": {
+  "es": {
+   "added": [],
+   "removed": [
+    "Doctor Who Christmas",
+    "Pluto TV Cine Navideño"
+   ],
+   "renamed": []
+  },
   "fr": {
    "added": [
     "Turbo",
@@ -395,12 +403,31 @@
     "Incroyables Transformations",
     "Enquêtes Criminelles",
     "Ciné Star Trek by Pluto TV",
-    "Les Marseillais"
-   ],
-   "removed": [
+    "Les Marseillais",
     "Sœur Thérèse.com"
    ],
+   "removed": [
+    "Sœur Thérèse.com",
+    "Turbo",
+    "Les Marseillais",
+    "Zone Interdite",
+    "Ciné Star Trek by Pluto TV",
+    "Enquêtes Criminelles",
+    "Incroyables Transformations"
+   ],
    "renamed": []
+  },
+  "it": {
+   "added": [],
+   "removed": [
+    "Pluto TV Festive Fireplace"
+   ],
+   "renamed": [
+    [
+     "Pluto TV Crackling  Fireplace",
+     "Pluto TV Fireplace"
+    ]
+   ]
   }
  }
 }
