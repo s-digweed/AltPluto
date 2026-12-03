@@ -390,10 +390,12 @@
  "2026-12-03": {
   "cl": {
    "added": [
-    "Motorvision TV"
+    "Motorvision TV",
+    "Dora, La Exploradora"
    ],
    "removed": [
-    "Dora, La Exploradora"
+    "Dora, La Exploradora",
+    "Motorvision TV"
    ],
    "renamed": []
   },

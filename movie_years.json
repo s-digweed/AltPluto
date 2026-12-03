@@ -2734,6 +2734,11 @@
 "t": 1795231495.2921844,
 "y": 2001
 },
+"v5|altimajornada|tentandosalvaromundosiraembarcaembuscade": {
+"o": false,
+"t": 1796310667.3473144,
+"y": 2019
+},
 "v5|altimanota|umajornalistatentaconvencerumpianistaato": {
 "o": false,
 "t": 1793971890.3616953,
@@ -4822,6 +4827,11 @@
 "v5|ataquenooceanopacfico|nestedocumentrioabordadaafasemaisimporta": {
 "o": false,
 "t": 1795511074.8772633,
+"y": null
+},
+"v5|ataquesolar|cientficosluchancontraeltiempoparaevitar": {
+"o": false,
+"t": 1796310663.2019446,
 "y": null
 },
 "v5|atcloserange|asonwantstobelikehisfatherandearnhimself": {
@@ -8104,6 +8114,11 @@
 "t": 1795411347.2340703,
 "y": 2001
 },
+"v5|canadianpacific|asurveyorforthecanadianpacificrailroadmu": {
+"o": false,
+"t": 1796310057.7639337,
+"y": 1949
+},
 "v5|canalstreet|afterkholistylesbecomesasuspectinthemyst": {
 "o": true,
 "t": 1795266060.1778507,
@@ -8208,6 +8223,11 @@
 "o": false,
 "t": 1795013392.433185,
 "y": 1979
+},
+"v5|capitodentesdesabreandodiamantemgico|marcopinkyevernicaenfrentamkahneocapitod": {
+"o": false,
+"t": 1796310667.3793478,
+"y": null
 },
 "v5|capote|in1959trumancapotelearnsaboutthehorrific": {
 "o": true,
@@ -8433,6 +8453,11 @@
 "o": false,
 "t": 1793971517.493895,
 "y": 1958
+},
+"v5|carygrantcharade|carygrantandaudreyhepburnisuperbthriller": {
+"o": false,
+"t": 1796310674.0469918,
+"y": null
 },
 "v5|carygrantdetliggeriblodet|klassisksatiromlivetpentidning": {
 "o": false,
@@ -12039,6 +12064,11 @@
 "t": 1794904247.280188,
 "y": 2004
 },
+"v5|deltafarce|threearmyreservistsboundforiraqareaccide": {
+"o": false,
+"t": 1796310057.8507845,
+"y": 2007
+},
 "v5|deltafarce|threehaplessguysaremistakenforarmyreserv": {
 "o": false,
 "t": 1795195614.4859867,
@@ -15049,6 +15079,11 @@
 "t": 1795071160.2434802,
 "y": 1985
 },
+"v5|elbosquemaldito|enunanocheelhijodesarahdesaparecedentrod": {
+"o": true,
+"t": 1796310058.534406,
+"y": null
+},
 "v5|elbuenoparanada|todostachabandetorpealpobrecapulinaahper": {
 "o": false,
 "t": 1796109958.5572696,
@@ -15128,6 +15163,11 @@
 "o": false,
 "t": 1794904269.5577152,
 "y": 1976
+},
+"v5|elchicohormiga3|pelleseveobligadoaabandonarsusvacaciones": {
+"o": false,
+"t": 1796310663.2429934,
+"y": null
 },
 "v5|elcircodecapulina|capulinaviajaamonterreyparatrabajarenunc": {
 "o": false,
@@ -15503,6 +15543,11 @@
 "o": false,
 "t": 1795013392.3493629,
 "y": 1980
+},
+"v5|elfinaldelaverdad|martinbehrensesunexpertoenterrorismoycon": {
+"o": false,
+"t": 1796310663.0975995,
+"y": null
 },
 "v5|elforastero|elaventurerocolehardenesacusadodeserunla": {
 "o": false,
@@ -22899,6 +22944,11 @@
 "t": 1796246656.7732008,
 "y": 2019
 },
+"v5|ilovemymum|umaduplademeefilhosoinadvertidamentedesp": {
+"o": false,
+"t": 1796310667.2698197,
+"y": 2019
+},
 "v5|iloveyouphillipmorris|aformerpoliceofficerjimcarreycomesoutoft": {
 "o": false,
 "t": 1794576296.3083599,
@@ -24848,6 +24898,11 @@
 "o": true,
 "t": 1794861398.8623633,
 "y": null
+},
+"v5|johnwickchapter2|legendaryhitmanjohnwickcomesoutofretirem": {
+"o": false,
+"t": 1796310057.720457,
+"y": 2017
 },
 "v5|johnwick|newyorkcitybecomesthebulletriddledplaygr": {
 "o": false,
@@ -34084,6 +34139,11 @@
 "t": 1795011860.566739,
 "y": null
 },
+"v5|noritmodoamor|adesignerdeinterioreslauraretornaaoestad": {
+"o": false,
+"t": 1796310667.4100032,
+"y": 2017
+},
 "v5|normofthenorthkingsizedadventure|anancientchineseartifacthasbeenstolenbya": {
 "o": false,
 "t": 1794903235.1832652,
@@ -37054,6 +37114,11 @@
 "t": 1795013386.148381,
 "y": null
 },
+"v5|playgirl|alexandraborowskimittezwanzigfotomodelld": {
+"o": false,
+"t": 1796310655.989512,
+"y": 1966
+},
 "v5|playmotel|afterleavingtheplaymotelrobertovinciandh": {
 "o": true,
 "t": 1795137499.0762992,
@@ -38078,6 +38143,11 @@
 "o": false,
 "t": 1795116024.7635314,
 "y": 2012
+},
+"v5|quemdiabosarthurfogel|umolharsobreaagitadaindstriaglobaldemsic": {
+"o": false,
+"t": 1796310667.4476974,
+"y": null
 },
 "v5|quemematenentusbrazos|durantelapocadelarevolucinralsehacehombr": {
 "o": false,
@@ -41908,6 +41978,11 @@
 "o": false,
 "t": 1795381899.7381458,
 "y": 2021
+},
+"v5|snowedinnchristmas|jennaandkevinvolunteerforaspecialassignm": {
+"o": false,
+"t": 1796310057.818146,
+"y": 2017
 },
 "v5|snowmance|unadonnadevedecidereseperseguirelastoria": {
 "o": false,
@@ -48544,6 +48619,11 @@
 "t": 1794861400.454394,
 "y": 2002
 },
+"v5|thetimetravelerswife|theunusualgeneticmakeupofalibrarianericb": {
+"o": false,
+"t": 1796310589.4688423,
+"y": 2009
+},
 "v5|thetimevortex|aquantumphysicsstudentmustfightforhislif": {
 "o": false,
 "t": 1795070938.7976575,
@@ -52594,6 +52674,11 @@
 "t": 1794970573.6294105,
 "y": 2015
 },
+"v5|viciniallignoto|mentreilmondoosservailcapitanowilliamdst": {
+"o": false,
+"t": 1796310661.0665083,
+"y": 2016
+},
 "v5|vickycristinabarcelona|dosamigasdevacacionesveraniegasenespaase": {
 "o": false,
 "t": 1795980353.1702006,
@@ -54287,6 +54372,11 @@
 "v5|yosoychuchoelroto|elcarpinterojessarriagaseenamoradeericam": {
 "o": false,
 "t": 1795013417.8327355,
+"y": null
+},
+"v5|yosoylapatrona|ernestoelcapomsbuscadodelamafiamuereenut": {
+"o": false,
+"t": 1796310663.1383872,
 "y": null
 },
 "v5|yosoylarevolucin|lapandilladeelchucorobauncargamentodearm": {
