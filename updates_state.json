@@ -1,13 +1,4 @@
 {
- "2026-11-26": {
-  "fr": {
-   "added": [],
-   "removed": [
-    "Echappées Belles & Co"
-   ],
-   "renamed": []
-  }
- },
  "2026-11-27": {
   "de": {
    "added": [
@@ -392,6 +383,22 @@
     "The Raccoons",
     "Mona The Vampire",
     "Northern Exposure"
+   ],
+   "renamed": []
+  }
+ },
+ "2026-12-03": {
+  "fr": {
+   "added": [
+    "Turbo",
+    "Zone Interdite",
+    "Incroyables Transformations",
+    "Enquêtes Criminelles",
+    "Ciné Star Trek by Pluto TV",
+    "Les Marseillais"
+   ],
+   "removed": [
+    "Sœur Thérèse.com"
    ],
    "renamed": []
   }
