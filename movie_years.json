@@ -664,6 +664,11 @@
 "t": 1794970581.4828134,
 "y": 2017
 },
+"v5|666elniodiablo|unavindepasajerosseprecipitadesdeelcielo": {
+"o": true,
+"t": 1796302854.6313794,
+"y": null
+},
 "v5|6balas|umexmercenriocontratadoporumlutadordeart": {
 "o": false,
 "t": 1794469368.2769086,
@@ -19354,6 +19359,11 @@
 "t": 1794181844.6523445,
 "y": 2013
 },
+"v5|fruitvalestation|thestoryofa22yearoldwhocrossespathswithf": {
+"o": false,
+"t": 1796302854.4747925,
+"y": 2013
+},
 "v5|fueradecontrol|lasociedadmodernatrazalneasentreelbienye": {
 "o": true,
 "t": 1795041540.5554595,
@@ -24838,6 +24848,11 @@
 "o": true,
 "t": 1794861398.8623633,
 "y": null
+},
+"v5|johnwick|newyorkcitybecomesthebulletriddledplaygr": {
+"o": false,
+"t": 1796302854.41682,
+"y": 2014
 },
 "v5|jointsecurityarea|skuddavfyresigrenseomrdetmellomnordogsrk": {
 "o": false,
@@ -32182,6 +32197,11 @@
 "v5|missmethischristmas|reginaisallsettofinaliseherdivorcewithfr": {
 "o": false,
 "t": 1795071042.1584961,
+"y": 2017
+},
+"v5|missmethischristmas|reginamovesintoherfriendssuiteatthechest": {
+"o": false,
+"t": 1796303030.7141476,
 "y": 2017
 },
 "v5|missopandora|apsreceberumpedidodesocorrodeumaembarcao": {
@@ -41045,9 +41065,9 @@
 "y": 2000
 },
 "v5|shallwedance|amarriedchicagoattorneyrichardgeretakesd": {
-"o": false,
+"o": true,
 "t": 1796296940.185098,
-"y": null
+"y": 2004
 },
 "v5|shane|alanladdeinehemaligerrevolverheldhilftsi": {
 "o": false,
@@ -53318,6 +53338,11 @@
 "o": false,
 "t": 1795070296.9363654,
 "y": 2021
+},
+"v5|welcometotijuana|ungrupodeviolentossicarioshanllegadoalac": {
+"o": false,
+"t": 1796303078.1408494,
+"y": null
 },
 "v5|wellsuitedforchristmas|rachelroccaisafashiondesignerwhomustdres": {
 "o": false,

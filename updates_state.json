@@ -388,6 +388,15 @@
   }
  },
  "2026-12-03": {
+  "cl": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
+   ],
+   "renamed": []
+  },
   "es": {
    "added": [
     "Pluto TV Cine Navideño",
