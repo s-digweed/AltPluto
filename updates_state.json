@@ -448,6 +448,26 @@
      "Pluto TV Crackling  Fireplace"
     ]
    ]
+  },
+  "se": {
+   "added": [
+    "Top Gear Classics",
+    "Paradise Hotel: Ny säsong",
+    "Top Gear Challenge",
+    "Top Gear Road Trips"
+   ],
+   "removed": [
+    "BBC Earth",
+    "BBC Lifestyle"
+   ],
+   "renamed": []
+  },
+  "us": {
+   "added": [
+    "Teen Wolf"
+   ],
+   "removed": [],
+   "renamed": []
   }
  }
 }

@@ -3054,6 +3054,11 @@
 "t": 1795958500.8472023,
 "y": null
 },
+"v5|amidsummershawaiiandream|duecoppieinviaggioperunaspedizionedirice": {
+"o": false,
+"t": 1796318365.9941845,
+"y": null
+},
 "v5|amidsummershawaiiandream|idennaparafraspshakespearesenmidsommarna": {
 "o": false,
 "t": 1795071195.3399138,
@@ -9162,6 +9167,11 @@
 "v5|christmasbreaka|cuandolamaestraaddisontateseenteradeques": {
 "o": false,
 "t": 1795214437.3062959,
+"y": null
+},
+"v5|christmasbunny|thechristmasbunnyisthestoryofamichiganfa": {
+"o": true,
+"t": 1796318117.297899,
 "y": null
 },
 "v5|christmascarousel|whenlilaishiredbytheroyalfamilyofancadia": {
@@ -21269,6 +21279,11 @@
 "t": 1795576267.7234643,
 "y": null
 },
+"v5|hauptsacheverliebt|frfernsehproduzentinrosieluftesnichtrund": {
+"o": false,
+"t": 1796318358.0936825,
+"y": 2007
+},
 "v5|hausarrest|nachankndigungihrerscheidungfindetsichei": {
 "o": false,
 "t": 1795597172.5799031,
@@ -24904,6 +24919,11 @@
 "t": 1796310057.720457,
 "y": 2017
 },
+"v5|johnwickchapter3parabellum|strippedofthehightablesprotectiveservice": {
+"o": false,
+"t": 1796317262.1682725,
+"y": 2019
+},
 "v5|johnwick|newyorkcitybecomesthebulletriddledplaygr": {
 "o": false,
 "t": 1796302854.41682,
@@ -26309,6 +26329,11 @@
 "t": 1795561487.3837078,
 "y": 1967
 },
+"v5|laciudaddelassombras|uncorredordesegurosdenuevayorkbuscaasuso": {
+"o": false,
+"t": 1796318369.566526,
+"y": null
+},
 "v5|lacollegiale|danieladopoesserestataperalcunianniincol": {
 "o": false,
 "t": 1795071166.1331074,
@@ -27293,6 +27318,11 @@
 "o": false,
 "t": 1795525504.3871386,
 "y": 1989
+},
+"v5|laposesindemary|unafamiliacompraunbarcoyliberaunapresenc": {
+"o": false,
+"t": 1796318369.4618218,
+"y": 2019
 },
 "v5|lapremonicin|cateblanchettenunthrillersobrenaturalcon": {
 "o": false,
@@ -43554,6 +43584,11 @@
 "t": 1795354196.5289466,
 "y": null
 },
+"v5|sweetcarolinaminhadocecarolina|josievoltaparacasaparacuidardossobrinhos": {
+"o": false,
+"t": 1796318376.518086,
+"y": null
+},
 "v5|sweetcarolina|josieerenmarketingchefsomvendertilbageti": {
 "o": false,
 "t": 1795071204.8478515,
@@ -49069,6 +49104,11 @@
 "t": 1795011850.883362,
 "y": 1999
 },
+"v5|thewords|anaspiringwriterpaysaheavypriceafterhefi": {
+"o": false,
+"t": 1796318234.9343724,
+"y": 2012
+},
 "v5|thewords|awriteratthepeakofhisliterarysuccessdisc": {
 "o": false,
 "t": 1795165266.7014904,
@@ -50724,6 +50764,11 @@
 "t": 1793863222.7989016,
 "y": 2015
 },
+"v5|umafotoantesdemorrer|umgrupodeamigosseenvolveemumacolisoentre": {
+"o": false,
+"t": 1796318376.411496,
+"y": 2018
+},
 "v5|umagrandeamizade|umaelefantedecircoaposentadaresgatadadae": {
 "o": false,
 "t": 1796216695.141092,
@@ -51158,6 +51203,11 @@
 "o": false,
 "t": 1795071161.9869072,
 "y": 2020
+},
+"v5|unamorecosgrande|vladimirpartedallarussiasanpietroburgodo": {
+"o": false,
+"t": 1796318366.0835397,
+"y": 2018
 },
 "v5|unamoredaricordare|tenleytrovafinalmenteilcoraggiodiincontr": {
 "o": false,
@@ -53404,6 +53454,11 @@
 "t": 1795102039.240376,
 "y": 2022
 },
+"v5|welcomehome|acouplesattemptatreconcilingtheirrelatio": {
+"o": false,
+"t": 1796318234.783802,
+"y": 2018
+},
 "v5|welcometochristmas|aresortdevelopertaskedwithfindingalocati": {
 "o": false,
 "t": 1795093811.7507684,
@@ -54029,6 +54084,11 @@
 "t": 1794469353.8369577,
 "y": 2016
 },
+"v5|wishmasterelgeniodelmal|cuandounapreciadordejoyasrecibeunagemaan": {
+"o": true,
+"t": 1796317262.4250972,
+"y": null
+},
 "v5|wishmaster|dieserfantasyhorrorklassikerderdreiforts": {
 "o": false,
 "t": 1795647864.3815744,
@@ -54102,6 +54162,11 @@
 "v5|wolfwarrior|scharfschtzelengfengschlietsichdenwolfwa": {
 "o": false,
 "t": 1795835154.9058847,
+"y": 2015
+},
+"v5|womaningold|mariaaltmannanelderlyjewishsurvivorofwor": {
+"o": false,
+"t": 1796318234.7181463,
 "y": 2015
 },
 "v5|womnnernochmnnersind|slimmoselymartinundwadekingsleylewissind": {
@@ -54493,6 +54558,11 @@
 "o": false,
 "t": 1795151034.7639759,
 "y": 1971
+},
+"v5|zapatillasferragamo|lamafiatienesusreajustesyhandecididopone": {
+"o": false,
+"t": 1796318369.388729,
+"y": null
 },
 "v5|zarkorrtheinvader|unastronaveconunmostrogigantesischiantas": {
 "o": false,
