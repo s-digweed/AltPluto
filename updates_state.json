@@ -389,7 +389,10 @@
  },
  "2026-12-03": {
   "es": {
-   "added": [],
+   "added": [
+    "Pluto TV Cine Navideño",
+    "Doctor Who Christmas"
+   ],
    "removed": [
     "Doctor Who Christmas",
     "Pluto TV Cine Navideño"
@@ -418,7 +421,9 @@
    "renamed": []
   },
   "it": {
-   "added": [],
+   "added": [
+    "Pluto TV Festive Fireplace"
+   ],
    "removed": [
     "Pluto TV Festive Fireplace"
    ],
@@ -426,6 +431,10 @@
     [
      "Pluto TV Crackling  Fireplace",
      "Pluto TV Fireplace"
+    ],
+    [
+     "Pluto TV Fireplace",
+     "Pluto TV Crackling  Fireplace"
     ]
    ]
   }
