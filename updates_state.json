@@ -576,11 +576,16 @@
    "added": [
     "Northern Exposure",
     "Mona The Vampire",
-    "The Raccoons"
+    "The Raccoons",
+    "Pluto TV Sports",
+    "Little House on the Prairie"
    ],
    "removed": [
     "Little House on the Prairie",
-    "Pluto TV Sports"
+    "Pluto TV Sports",
+    "Mona The Vampire",
+    "The Raccoons",
+    "Northern Exposure"
    ],
    "renamed": []
   },
