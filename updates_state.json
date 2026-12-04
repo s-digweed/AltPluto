@@ -483,6 +483,19 @@
   }
  },
  "2026-12-04": {
+  "ca": {
+   "added": [],
+   "removed": [
+    "Little House on the Prairie",
+    "The Lone Ranger",
+    "Pluto TV Advent Calendar",
+    "Murder, She Wrote",
+    "Universal Action",
+    "Zuffa Boxing Prelims",
+    "Universal Crime"
+   ],
+   "renamed": []
+  },
   "cl": {
    "added": [
     "Dora, La Exploradora"
@@ -512,12 +525,22 @@
   "es": {
    "added": [
     "Pluto TV Cine Navideño",
-    "Doctor Who Christmas"
+    "Doctor Who Christmas",
+    "Urgencias médicas de Pluto TV",
+    "Sobreviví"
    ],
    "removed": [
     "Doctor Who Christmas",
-    "Pluto TV Cine Navideño"
+    "Pluto TV Cine Navideño",
+    "Series made in Spain de Pluto TV"
    ],
+   "renamed": []
+  },
+  "fr": {
+   "added": [
+    "Ciné Charme by Pluto TV"
+   ],
+   "removed": [],
    "renamed": []
   },
   "it": {
