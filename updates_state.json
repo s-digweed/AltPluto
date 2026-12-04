@@ -572,6 +572,18 @@
     ]
    ]
   },
+  "uk": {
+   "added": [
+    "Northern Exposure",
+    "Mona The Vampire",
+    "The Raccoons"
+   ],
+   "removed": [
+    "Little House on the Prairie",
+    "Pluto TV Sports"
+   ],
+   "renamed": []
+  },
   "us": {
    "added": [
     "Pluto TV ROCKY + Creed",
@@ -590,7 +602,8 @@
     "Ebony TV Drama",
     "GrowthDay Network",
     "CBS News Texas",
-    "Pluto TV ROCKY + Creed"
+    "Pluto TV ROCKY + Creed",
+    "Zuffa Boxing Prelims"
    ],
    "renamed": []
   }
