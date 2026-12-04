@@ -507,10 +507,12 @@
   },
   "cl": {
    "added": [
-    "Dora, La Exploradora"
+    "Dora, La Exploradora",
+    "Motorvision TV"
    ],
    "removed": [
-    "Motorvision TV"
+    "Motorvision TV",
+    "Dora, La Exploradora"
    ],
    "renamed": []
   },
