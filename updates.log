@@ -8,14 +8,22 @@ Times in UTC. A date only appears if something changed that day.
 US
 
 Added
++ CBS News Pittsburgh
 + CBS News Texas
 + Ebony TV Drama
 + GrowthDay Network
++ Pluto TV Mystery Drama
 + Pluto TV ROCKY + Creed
++ Teen Wolf
++ Zuffa Boxing Prelims
 
 Removed
 - CBS News Pittsburgh
+- CBS News Texas
+- Ebony TV Drama
+- GrowthDay Network
 - Pluto TV Mystery Drama
+- Pluto TV ROCKY + Creed
 - Teen Wolf
 
 
@@ -24,14 +32,23 @@ DE
 Added
 + CouchZone – The Pluto TV Darts Watch Party
 + MODUS Super Series - Deutsche Woche
++ Star Trek: Deep Space Nine
 + Star Trek: The Original Series
++ The Last Flight
 
 Removed
+- CouchZone – The Pluto TV Darts Watch Party
+- MODUS Super Series - Deutsche Woche
 - Star Trek: Deep Space Nine
+- Star Trek: The Original Series
 - The Last Flight
 
 
 ES
+
+Added
++ Doctor Who Christmas
++ Pluto TV Cine Navideño
 
 Removed
 - Doctor Who Christmas
@@ -40,11 +57,15 @@ Removed
 
 IT
 
+Added
++ Pluto TV Festive Fireplace
+
 Removed
 - Pluto TV Festive Fireplace
 
 Renamed
 ~ Pluto TV Crackling  Fireplace to Pluto TV Fireplace
+~ Pluto TV Fireplace to Pluto TV Crackling  Fireplace
 
 
 CL

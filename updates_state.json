@@ -496,16 +496,24 @@
    "added": [
     "Star Trek: The Original Series",
     "MODUS Super Series - Deutsche Woche",
-    "CouchZone – The Pluto TV Darts Watch Party"
+    "CouchZone – The Pluto TV Darts Watch Party",
+    "The Last Flight",
+    "Star Trek: Deep Space Nine"
    ],
    "removed": [
     "The Last Flight",
-    "Star Trek: Deep Space Nine"
+    "Star Trek: Deep Space Nine",
+    "CouchZone – The Pluto TV Darts Watch Party",
+    "Star Trek: The Original Series",
+    "MODUS Super Series - Deutsche Woche"
    ],
    "renamed": []
   },
   "es": {
-   "added": [],
+   "added": [
+    "Pluto TV Cine Navideño",
+    "Doctor Who Christmas"
+   ],
    "removed": [
     "Doctor Who Christmas",
     "Pluto TV Cine Navideño"
@@ -513,7 +521,9 @@
    "renamed": []
   },
   "it": {
-   "added": [],
+   "added": [
+    "Pluto TV Festive Fireplace"
+   ],
    "removed": [
     "Pluto TV Festive Fireplace"
    ],
@@ -521,6 +531,10 @@
     [
      "Pluto TV Crackling  Fireplace",
      "Pluto TV Fireplace"
+    ],
+    [
+     "Pluto TV Fireplace",
+     "Pluto TV Crackling  Fireplace"
     ]
    ]
   },
@@ -529,12 +543,20 @@
     "Pluto TV ROCKY + Creed",
     "GrowthDay Network",
     "Ebony TV Drama",
-    "CBS News Texas"
+    "CBS News Texas",
+    "CBS News Pittsburgh",
+    "Pluto TV Mystery Drama",
+    "Zuffa Boxing Prelims",
+    "Teen Wolf"
    ],
    "removed": [
     "CBS News Pittsburgh",
     "Teen Wolf",
-    "Pluto TV Mystery Drama"
+    "Pluto TV Mystery Drama",
+    "Ebony TV Drama",
+    "GrowthDay Network",
+    "CBS News Texas",
+    "Pluto TV ROCKY + Creed"
    ],
    "renamed": []
   }
