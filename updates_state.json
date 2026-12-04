@@ -1,29 +1,4 @@
 {
- "2026-11-27": {
-  "de": {
-   "added": [
-    "CouchZone – The Pluto TV Darts Watch Party"
-   ],
-   "removed": [],
-   "renamed": []
-  },
-  "dk": {
-   "added": [
-    "Til julefrokost hos r8Dio"
-   ],
-   "removed": [
-    "Til julefrokost hos r8Dio"
-   ],
-   "renamed": []
-  },
-  "no": {
-   "added": [],
-   "removed": [
-    "Fangene på Fortet"
-   ],
-   "renamed": []
-  }
- },
  "2026-11-30": {
   "ca": {
    "added": [
@@ -504,6 +479,63 @@
     "Teen Wolf"
    ],
    "removed": [],
+   "renamed": []
+  }
+ },
+ "2026-12-04": {
+  "cl": {
+   "added": [
+    "Dora, La Exploradora"
+   ],
+   "removed": [
+    "Motorvision TV"
+   ],
+   "renamed": []
+  },
+  "de": {
+   "added": [
+    "Star Trek: The Original Series",
+    "MODUS Super Series - Deutsche Woche",
+    "CouchZone – The Pluto TV Darts Watch Party"
+   ],
+   "removed": [
+    "The Last Flight",
+    "Star Trek: Deep Space Nine"
+   ],
+   "renamed": []
+  },
+  "es": {
+   "added": [],
+   "removed": [
+    "Doctor Who Christmas",
+    "Pluto TV Cine Navideño"
+   ],
+   "renamed": []
+  },
+  "it": {
+   "added": [],
+   "removed": [
+    "Pluto TV Festive Fireplace"
+   ],
+   "renamed": [
+    [
+     "Pluto TV Crackling  Fireplace",
+     "Pluto TV Fireplace"
+    ]
+   ]
+  },
+  "us": {
+   "added": [
+    "Pluto TV ROCKY + Creed",
+    "GrowthDay Network",
+    "Ebony TV Drama",
+    "CBS News Texas"
+   ],
+   "removed": [
+    "CBS News Pittsburgh",
+    "Teen Wolf",
+    "Pluto TV Mystery Drama"
+   ],
    "renamed": []
   }
  }
