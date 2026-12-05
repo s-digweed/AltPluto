@@ -414,6 +414,11 @@
 "t": 1795137833.8565416,
 "y": 2017
 },
+"v5|2daysinthevalley|gjrenfeililivetoghvemvethvorduenderoppfo": {
+"o": false,
+"t": 1796433691.5395103,
+"y": null
+},
 "v5|2daysinthevalley|sivousvouscartezdudroitcheminvoussavezce": {
 "o": false,
 "t": 1796361831.512124,
@@ -12019,6 +12024,11 @@
 "t": 1793902203.6949117,
 "y": 2018
 },
+"v5|deadlydescent|descensomortalesunapelculadehorrorpsicol": {
+"o": false,
+"t": 1796433668.2836757,
+"y": 2013
+},
 "v5|deadlypatient|whendrhillaryspensersavesthelifeofgregor": {
 "o": true,
 "t": 1794943117.8763144,
@@ -12248,6 +12258,11 @@
 "o": false,
 "t": 1795107925.8316162,
 "y": 1980
+},
+"v5|defiance|defianceerdenutroligemensandehistorieomt": {
+"o": false,
+"t": 1796433701.5618012,
+"y": 2008
 },
 "v5|defiance|defiancerdenotroligamensannahistorienomt": {
 "o": false,
@@ -16489,6 +16504,11 @@
 "t": 1795137802.673756,
 "y": 2014
 },
+"v5|eloficialyelespa|en1894elcapitnfrancsalfreddreyfusunjoven": {
+"o": false,
+"t": 1796433668.4143667,
+"y": 2019
+},
 "v5|eloise|cuatroamigosirrumpenenunaviejainstitucin": {
 "o": false,
 "t": 1795647868.1579719,
@@ -17512,6 +17532,11 @@
 "v5|enviadodelcielo|cuandounpastordelcentrodelaciudadesreasi": {
 "o": false,
 "t": 1794943187.6213236,
+"y": null
+},
+"v5|enviadosdelfuturo2|davidherdegeselnicosobrevivientedeunexpe": {
+"o": false,
+"t": 1796433675.3247924,
 "y": null
 },
 "v5|epacadono2|aventurasemocionantesajudamasalvaraarcad": {
@@ -19474,6 +19499,11 @@
 "t": 1793828766.7258143,
 "y": 1969
 },
+"v5|frdreidollarblei|rudywallacefindetdieranchseinestotenvate": {
+"o": false,
+"t": 1796433662.008269,
+"y": 1964
+},
 "v5|freakedladisparatadaparadadelosmonstruos|rickycontratadoporunaempresaparapatrocin": {
 "o": false,
 "t": 1794943170.1476028,
@@ -19923,6 +19953,11 @@
 "o": false,
 "t": 1795287863.8019197,
 "y": 2013
+},
+"v5|fury|dopoventiannidicarcerefoleyhachiusoconla": {
+"o": false,
+"t": 1796433671.2881467,
+"y": null
 },
 "v5|fusiditesta2waynestock|avendoottenutolostatusdidivinitcomeperso": {
 "o": false,
@@ -29099,6 +29134,11 @@
 "t": 1794970597.1820278,
 "y": null
 },
+"v5|leprechaunelorigen|dosjvenesparejasvandemochilerosporirland": {
+"o": true,
+"t": 1796432453.5130293,
+"y": null
+},
 "v5|leprixdusecret|katervedefonderlafamilleidaleetpousekenl": {
 "o": false,
 "t": 1795403793.3727648,
@@ -29278,6 +29318,11 @@
 "o": true,
 "t": 1794943140.8000119,
 "y": 2010
+},
+"v5|letthewrongonein|mattstehtvoreinerblutigenwahldenvampiris": {
+"o": false,
+"t": 1796433661.8851097,
+"y": 2021
 },
 "v5|lettisbagliati|francofranchiciccioingrassiaraimondovian": {
 "o": false,
@@ -30329,6 +30374,11 @@
 "t": 1794725855.0461535,
 "y": null
 },
+"v5|lostriver|lostriverforegrietsurrealistiskdrmmeland": {
+"o": false,
+"t": 1796433691.3792033,
+"y": null
+},
 "v5|losttime|valrieserendchezlemdecinavecsasurmelissa": {
 "o": false,
 "t": 1794970542.1441684,
@@ -31058,6 +31108,11 @@
 "o": false,
 "t": 1796080266.3380513,
 "y": null
+},
+"v5|maggie|whenadeadlyzombievirussweepsthenationafa": {
+"o": false,
+"t": 1796433524.3669267,
+"y": 2015
 },
 "v5|magicaladventuresintheforbiddencity|inanotherworldabigaillivesinacitywhosebo": {
 "o": true,
@@ -35749,6 +35804,11 @@
 "t": 1795670787.0838642,
 "y": null
 },
+"v5|omaioramordomundo|umacomdiasobreasalegriasdamaternidade": {
+"o": false,
+"t": 1796433683.0484598,
+"y": null
+},
 "v5|omandadoaleidebreaker|johnbreakereseudelegadolevamumprisioneir": {
 "o": false,
 "t": 1795123553.1481483,
@@ -36056,7 +36116,7 @@
 },
 "v5|oogabooga|unospiritovendicativoprendepossessodiuna": {
 "o": false,
-"t": 1793828781.8598547,
+"t": 1796433671.0764875,
 "y": null
 },
 "v5|oolhodomal|sydneywellscegadesdeumatragdianainfnciaa": {
@@ -36358,6 +36418,11 @@
 "o": false,
 "t": 1795013437.276178,
 "y": null
+},
+"v5|oscondenados2|randyortoneericrobertsacendemumbarrildep": {
+"o": false,
+"t": 1796433683.1510353,
+"y": 2015
 },
 "v5|oscurasintenciones|mollyisstrugglingwithbeinganewmombutafte": {
 "o": false,
@@ -38754,6 +38819,11 @@
 "t": 1795214446.219631,
 "y": 2021
 },
+"v5|punhosdavingana|umcampeodeartesmarciaismistasobrigadoare": {
+"o": false,
+"t": 1796433682.9456186,
+"y": 2021
+},
 "v5|punisherwarzone|frankcastleknownasthepunisherruthlesslyd": {
 "o": false,
 "t": 1793970373.2398233,
@@ -40502,6 +40572,11 @@
 "v5|rosemarysbaby|dethrrberttelsenomettungtparsomvntarsitt": {
 "o": false,
 "t": 1796418366.1852891,
+"y": 1968
+},
+"v5|rosemarysbaby|historienometungtparsomventersittfrsteba": {
+"o": false,
+"t": 1796433691.2652628,
 "y": 1968
 },
 "v5|rosemarysbaby|rosemaryzoesaldanaogguypatrickjadamsstar": {
@@ -48499,6 +48574,11 @@
 "t": 1794943166.5130355,
 "y": null
 },
+"v5|theninjastrikesback|efteratthafrsktblihederligdrasentidigare": {
+"o": false,
+"t": 1796433695.9985712,
+"y": null
+},
 "v5|theninthgatelas|romanpolanskidirigeyjohnnydeppprotagoniz": {
 "o": true,
 "t": 1795525252.4068792,
@@ -49417,6 +49497,11 @@
 "v5|thestreetfighterslastrevenge|legosoldatenochkaratemstarentsurugirpupp": {
 "o": false,
 "t": 1796167117.2311962,
+"y": null
+},
+"v5|thestylist|denensommefrisrclairedrmmerofteomatndrel": {
+"o": false,
+"t": 1796433701.7317803,
 "y": null
 },
 "v5|thestylist|denensommefrisrenclairedrmmerofteomendre": {
@@ -51173,6 +51258,11 @@
 "o": false,
 "t": 1796353458.3570187,
 "y": 2018
+},
+"v5|triggerpoint|nicolasshawestunagentspcialamricainlaret": {
+"o": false,
+"t": 1796433665.0361354,
+"y": 2021
 },
 "v5|triggerpoint|shawexmembrodeiservizisegretidelitesitro": {
 "o": false,
@@ -53394,6 +53484,11 @@
 "t": 1794903237.6291203,
 "y": 2026
 },
+"v5|vampirevirus|ayoungwomancontractsadeadlyvirusafteranu": {
+"o": false,
+"t": 1796433393.4960186,
+"y": 2020
+},
 "v5|vampirevirus|unejeunefemmecontracteunvirusmortelaprsu": {
 "o": false,
 "t": 1795396425.658381,
@@ -54919,6 +55014,11 @@
 "t": 1795041752.4081268,
 "y": 2009
 },
+"v5|wildmen|ineinemverzweifeltenversuchseinelebenskr": {
+"o": false,
+"t": 1796433661.7324145,
+"y": 2022
+},
 "v5|wildmouse|denbermdemusikkritikerngeorgjosefhaderfr": {
 "o": false,
 "t": 1795041782.0111535,
@@ -55208,6 +55308,11 @@
 "o": false,
 "t": 1794903237.5498202,
 "y": 2022
+},
+"v5|wolfsmilch|jacknicholsonspieltfrancisphelaneinenbal": {
+"o": false,
+"t": 1796433661.6279097,
+"y": 1987
 },
 "v5|wolfwarrior2|unexufficialedellosquadronewolfwarriorde": {
 "o": false,
