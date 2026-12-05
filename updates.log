@@ -8,14 +8,21 @@ Times in UTC. A date only appears if something changed that day.
 US
 
 Added
++ CBS News Pittsburgh
 + CBS News Texas
 + Ebony TV Drama
 + GrowthDay Network
++ Pluto TV Mystery Drama
 + Pluto TV ROCKY + Creed
++ Teen Wolf
 
 Removed
 - CBS News Pittsburgh
+- CBS News Texas
+- Ebony TV Drama
+- GrowthDay Network
 - Pluto TV Mystery Drama
+- Pluto TV ROCKY + Creed
 - Teen Wolf
 
 
@@ -30,6 +37,15 @@ Removed
 Renamed
 ~ Pluto TV Crackling  Fireplace to Pluto TV Fireplace
 ~ Pluto TV Fireplace to Pluto TV Crackling  Fireplace
+
+
+MX
+
+Added
++ Motorvision TV
+
+Removed
+- Dora, La Exploradora
 
 
 AR

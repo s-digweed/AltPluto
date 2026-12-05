@@ -669,6 +669,15 @@
     ]
    ]
   },
+  "mx": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
+   ],
+   "renamed": []
+  },
   "se": {
    "added": [
     "Top Gear Road Trips",
@@ -693,12 +702,19 @@
     "CBS News Texas",
     "GrowthDay Network",
     "Ebony TV Drama",
-    "Pluto TV ROCKY + Creed"
+    "Pluto TV ROCKY + Creed",
+    "Teen Wolf",
+    "Pluto TV Mystery Drama",
+    "CBS News Pittsburgh"
    ],
    "removed": [
     "CBS News Pittsburgh",
     "Pluto TV Mystery Drama",
-    "Teen Wolf"
+    "Teen Wolf",
+    "Ebony TV Drama",
+    "Pluto TV ROCKY + Creed",
+    "GrowthDay Network",
+    "CBS News Texas"
    ],
    "renamed": []
   }
