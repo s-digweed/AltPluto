@@ -7,11 +7,15 @@ Times in UTC. A date only appears if something changed that day.
 
 IT
 
+Added
++ Pluto TV Festive Fireplace
+
 Removed
 - Pluto TV Festive Fireplace
 
 Renamed
 ~ Pluto TV Crackling  Fireplace to Pluto TV Fireplace
+~ Pluto TV Fireplace to Pluto TV Crackling  Fireplace
 
 
 AR
@@ -25,9 +29,17 @@ Removed
 - Motorvision TV
 
 
+BR
+
+Removed
+- Todo Mundo Odeia o Chris
+
+
 SE
 
 Added
++ BBC Earth
++ BBC Lifestyle
 + Paradise Hotel: Ny säsong
 + Top Gear Challenge
 + Top Gear Classics
@@ -36,11 +48,17 @@ Added
 Removed
 - BBC Earth
 - BBC Lifestyle
+- Paradise Hotel: Ny säsong
+- Top Gear Challenge
+- Top Gear Classics
+- Top Gear Road Trips
 
 
 DK
 
 Added
++ BBC Earth
++ BBC Lifestyle
 + Top Gear Challenge
 + Top Gear Classics
 + Top Gear Road Trips
@@ -48,6 +66,9 @@ Added
 Removed
 - BBC Earth
 - BBC Lifestyle
+- Top Gear Challenge
+- Top Gear Classics
+- Top Gear Road Trips
 
 
 ========================================

@@ -625,20 +625,34 @@
    ],
    "renamed": []
   },
+  "br": {
+   "added": [],
+   "removed": [
+    "Todo Mundo Odeia o Chris"
+   ],
+   "renamed": []
+  },
   "dk": {
    "added": [
     "Top Gear Challenge",
     "Top Gear Classics",
-    "Top Gear Road Trips"
+    "Top Gear Road Trips",
+    "BBC Lifestyle",
+    "BBC Earth"
    ],
    "removed": [
     "BBC Earth",
-    "BBC Lifestyle"
+    "BBC Lifestyle",
+    "Top Gear Road Trips",
+    "Top Gear Classics",
+    "Top Gear Challenge"
    ],
    "renamed": []
   },
   "it": {
-   "added": [],
+   "added": [
+    "Pluto TV Festive Fireplace"
+   ],
    "removed": [
     "Pluto TV Festive Fireplace"
    ],
@@ -646,6 +660,10 @@
     [
      "Pluto TV Crackling  Fireplace",
      "Pluto TV Fireplace"
+    ],
+    [
+     "Pluto TV Fireplace",
+     "Pluto TV Crackling  Fireplace"
     ]
    ]
   },
@@ -654,11 +672,17 @@
     "Top Gear Road Trips",
     "Paradise Hotel: Ny säsong",
     "Top Gear Classics",
-    "Top Gear Challenge"
+    "Top Gear Challenge",
+    "BBC Earth",
+    "BBC Lifestyle"
    ],
    "removed": [
     "BBC Lifestyle",
-    "BBC Earth"
+    "BBC Earth",
+    "Top Gear Road Trips",
+    "Top Gear Classics",
+    "Top Gear Challenge",
+    "Paradise Hotel: Ny säsong"
    ],
    "renamed": []
   }
