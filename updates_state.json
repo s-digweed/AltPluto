@@ -624,6 +624,43 @@
     "Motorvision TV"
    ],
    "renamed": []
+  },
+  "dk": {
+   "added": [
+    "Top Gear Challenge",
+    "Top Gear Classics",
+    "Top Gear Road Trips"
+   ],
+   "removed": [
+    "BBC Earth",
+    "BBC Lifestyle"
+   ],
+   "renamed": []
+  },
+  "it": {
+   "added": [],
+   "removed": [
+    "Pluto TV Festive Fireplace"
+   ],
+   "renamed": [
+    [
+     "Pluto TV Crackling  Fireplace",
+     "Pluto TV Fireplace"
+    ]
+   ]
+  },
+  "se": {
+   "added": [
+    "Top Gear Road Trips",
+    "Paradise Hotel: Ny säsong",
+    "Top Gear Classics",
+    "Top Gear Challenge"
+   ],
+   "removed": [
+    "BBC Lifestyle",
+    "BBC Earth"
+   ],
+   "renamed": []
   }
  }
 }
