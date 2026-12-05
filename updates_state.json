@@ -687,6 +687,20 @@
     "Paradise Hotel: Ny säsong"
    ],
    "renamed": []
+  },
+  "us": {
+   "added": [
+    "CBS News Texas",
+    "GrowthDay Network",
+    "Ebony TV Drama",
+    "Pluto TV ROCKY + Creed"
+   ],
+   "removed": [
+    "CBS News Pittsburgh",
+    "Pluto TV Mystery Drama",
+    "Teen Wolf"
+   ],
+   "renamed": []
   }
  }
 }
