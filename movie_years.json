@@ -10539,6 +10539,11 @@
 "t": 1794904270.5113475,
 "y": 2007
 },
+"v5|conductaindebida|cuandounhombredesesperadoencuentraunabol": {
+"o": false,
+"t": 1796454361.0928473,
+"y": 2021
+},
 "v5|conduoperigosa|umexpilotodecorridasequestradoporumladro": {
 "o": false,
 "t": 1794970594.5258327,
@@ -10663,6 +10668,11 @@
 "o": false,
 "t": 1795396428.5533745,
 "y": 2006
+},
+"v5|conquestofspace|larouesatelliteartificielsetrouveenorbit": {
+"o": false,
+"t": 1796454357.4446797,
+"y": 1955
 },
 "v5|consegnapernatale|commediaromanticachevedelaprotagonistamo": {
 "o": false,
@@ -16142,6 +16152,11 @@
 "v5|elincidentedellagofalcon|losextraterrestresvisitanlatierraamenudo": {
 "o": false,
 "t": 1794904282.6914895,
+"y": null
+},
+"v5|elincidente|eltiemponosedetienettampoco": {
+"o": false,
+"t": 1796454361.2277348,
 "y": null
 },
 "v5|elincomprendido|altrabajarenproblemasderivadosdesupasado": {
@@ -32354,6 +32369,11 @@
 "t": 1795102039.7045004,
 "y": null
 },
+"v5|menordeedad|kylebuscaenlascallesdelaciudadasuhermana": {
+"o": false,
+"t": 1796454361.1577692,
+"y": null
+},
 "v5|mensajedeamorenunabotella|desafortunadamenteenelamorabbeycompartel": {
 "o": false,
 "t": 1795123533.3642004,
@@ -32453,6 +32473,11 @@
 "o": false,
 "t": 1794156289.9151533,
 "y": 2015
+},
+"v5|merrymissedconnection|marieaccidentallyswapsdiarieswithastrang": {
+"o": true,
+"t": 1796454049.7003195,
+"y": null
 },
 "v5|merryswitchmas|theholidaystakeawrongturnwhenidenticaltw": {
 "o": false,
@@ -35338,6 +35363,11 @@
 "o": false,
 "t": 1795332371.8306687,
 "y": 2012
+},
+"v5|obeijonoasfalto|aosocorrerumhomematropeladoarandirouvese": {
+"o": false,
+"t": 1796454364.1026134,
+"y": 2018
 },
 "v5|objectofobession|adivorceeseducedandimprisonedbyamysterio": {
 "o": true,
@@ -41014,6 +41044,11 @@
 "t": 1795323657.021125,
 "y": 2018
 },
+"v5|rwbyvolume7|teamrwbyarebroughttherelicofknowledgetoa": {
+"o": false,
+"t": 1796454049.5182817,
+"y": 2019
+},
 "v5|rwbyvolume9|rwbyhavebeenthrustintoanunknownworldknow": {
 "o": false,
 "t": 1795842051.5342338,
@@ -41757,6 +41792,11 @@
 "v5|seddevenganza|unagentequetrabajabadeencubiertoenlamafi": {
 "o": false,
 "t": 1796195158.0919065,
+"y": null
+},
+"v5|seduccinporeljuego|ellaconoceaabelydescubreelparsdelosjuego": {
+"o": false,
+"t": 1796454361.1246564,
 "y": null
 },
 "v5|seduoemorte|ababmichellewinstonkerirussellconsegueoe": {
@@ -45122,6 +45162,11 @@
 "v5|teeth2007|stillastrangertoherownbodyahighschoolstu": {
 "o": false,
 "t": 1796167122.8491263,
+"y": null
+},
+"v5|teiadecorrupo|liamumexcondenadotentandoreconquistaroam": {
+"o": false,
+"t": 1796454364.1185164,
 "y": null
 },
 "v5|teiadecrimes|oxerifealdenrockwellestsepreparandoparau": {
@@ -52122,6 +52167,11 @@
 "v5|umnatalbrilhante|umnovovizinhodecidecolocartantasluzesden": {
 "o": false,
 "t": 1795353265.5949376,
+"y": null
+},
+"v5|umpedidoespecial|suamentetinha81anosseucorpotinha18anosum": {
+"o": false,
+"t": 1796454364.135758,
 "y": null
 },
 "v5|umpestinhanafazenda|benummeninodetrezeanospraticatravessuras": {
