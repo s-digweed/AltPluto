@@ -2139,6 +2139,11 @@
 "t": 1795483449.6940713,
 "y": 1998
 },
+"v5|ainvaso|depoisquesuapequenacidadeaustralianaaniq": {
+"o": false,
+"t": 1796570697.7937589,
+"y": null
+},
 "v5|airesdeesperanza|deldirectorjasonreitmanairesdeesperanzap": {
 "o": false,
 "t": 1795071170.9763343,
@@ -2958,6 +2963,11 @@
 "o": false,
 "t": 1796389563.4526181,
 "y": 2019
+},
+"v5|amaldiodacasawinchester|afterthesuddendeathofherfamilyfirearmshe": {
+"o": false,
+"t": 1796570697.8851256,
+"y": 2018
 },
 "v5|amaldiodojerunei|estefilmecontaahistriadopassadodopovomel": {
 "o": false,
@@ -25704,6 +25714,11 @@
 "t": 1793971684.441032,
 "y": 2015
 },
+"v5|jeremas|jeremasabandonaasufamiliaparaadvertiralp": {
+"o": false,
+"t": 1796570688.9848356,
+"y": null
+},
 "v5|jeremias|paraalertaropovodejerusalmdadestruiodesu": {
 "o": false,
 "t": 1795116035.1535053,
@@ -30401,7 +30416,7 @@
 },
 "v5|locasporeldinero|despusdequesuesposopierdeeltrabajounaama": {
 "o": false,
-"t": 1793928420.6210473,
+"t": 1796570688.8579552,
 "y": null
 },
 "v5|lochnessilrisvegliodelmostro|unaspedizioneriportaallalucelanticacreat": {
@@ -38114,6 +38129,11 @@
 "t": 1794257637.722627,
 "y": 2016
 },
+"v5|patriotsday|intheaftermathofthebostonmarathonbombing": {
+"o": false,
+"t": 1796570335.9522314,
+"y": 2016
+},
 "v5|paulodetarso|estaahistriadepaulodetarsoperseguidordec": {
 "o": false,
 "t": 1795332372.4363074,
@@ -41813,6 +41833,11 @@
 "o": true,
 "t": 1795793112.513725,
 "y": null
+},
+"v5|sabrina|ochoferdeumaricafamliaenviasuafilhasabri": {
+"o": false,
+"t": 1796570697.7042556,
+"y": 1995
 },
 "v5|sachrangteil1|chronikdesbayerischendorfssachrangzurzei": {
 "o": false,
