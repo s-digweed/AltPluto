@@ -720,6 +720,15 @@
   }
  },
  "2026-12-06": {
+  "ar": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
+   ],
+   "renamed": []
+  },
   "mx": {
    "added": [
     "Dora, La Exploradora"
