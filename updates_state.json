@@ -718,5 +718,29 @@
    ],
    "renamed": []
   }
+ },
+ "2026-12-06": {
+  "mx": {
+   "added": [
+    "Dora, La Exploradora"
+   ],
+   "removed": [
+    "Motorvision TV"
+   ],
+   "renamed": []
+  },
+  "se": {
+   "added": [
+    "BBC Lifestyle",
+    "BBC Earth"
+   ],
+   "removed": [
+    "Top Gear Challenge",
+    "Top Gear Classics",
+    "Paradise Hotel: Ny säsong",
+    "Top Gear Road Trips"
+   ],
+   "renamed": []
+  }
  }
 }
