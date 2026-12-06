@@ -731,12 +731,29 @@
    ],
    "renamed": []
   },
-  "mx": {
+  "fr": {
    "added": [
-    "Dora, La Exploradora"
+    "Ciné Star Trek by Pluto TV",
+    "Turbo",
+    "Zone Interdite",
+    "Les Marseillais",
+    "Enquêtes Criminelles",
+    "Incroyables Transformations"
    ],
    "removed": [
+    "Sœur Thérèse.com",
+    "Ciné Charme by Pluto TV"
+   ],
+   "renamed": []
+  },
+  "mx": {
+   "added": [
+    "Dora, La Exploradora",
     "Motorvision TV"
+   ],
+   "removed": [
+    "Motorvision TV",
+    "Dora, La Exploradora"
    ],
    "renamed": []
   },
