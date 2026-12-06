@@ -1374,6 +1374,11 @@
 "t": 1794156601.4596016,
 "y": 2013
 },
+"v5|aconquistadasibria|umjovemoficialnasibriaenfrentaamoreperig": {
+"o": false,
+"t": 1796540669.9506867,
+"y": 2019
+},
 "v5|acosados|chuckesunveteranodeguerrasinempleoundaen": {
 "o": false,
 "t": 1796094268.3017926,
@@ -5787,6 +5792,11 @@
 "v5|badmoms|pushedbeyondtheirlimitsthreeoverworkedan": {
 "o": false,
 "t": 1796519924.1154675,
+"y": 2016
+},
+"v5|badsanta2|fueledbycheapwhiskeyandgreedafoulmouthed": {
+"o": false,
+"t": 1796540639.4163382,
 "y": 2016
 },
 "v5|badsanta2|fueledbycheapwhiskeygreedandhatredwillie": {
@@ -24659,6 +24669,11 @@
 "t": 1794943173.2900894,
 "y": null
 },
+"v5|innamorarsisulghiaccio|ungiocatoreprofessionistadihockeyelaprop": {
+"o": false,
+"t": 1796540666.286861,
+"y": 2018
+},
 "v5|inocenciayjuventud|roberttisdallencuentraenlaplayaelcuerpos": {
 "o": false,
 "t": 1794943168.681647,
@@ -26636,7 +26651,7 @@
 },
 "v5|kidnapped|in18thcenturyscotlandyoungdavidbalfouris": {
 "o": true,
-"t": 1793902391.4240527,
+"t": 1796540617.555153,
 "y": null
 },
 "v5|kidnappingmrheineken|in1983fivelongtimefriendssuccessfullykid": {
@@ -31434,6 +31449,11 @@
 "t": 1795041730.0571115,
 "y": 2019
 },
+"v5|maanacuandocomiencelaguerra|cuandosupasesinvadidoysusfamiliassecuest": {
+"o": false,
+"t": 1796540667.505536,
+"y": null
+},
 "v5|maanasernhombres|eldirectordecineenriquetrabajaenlapelcul": {
 "o": false,
 "t": 1794970575.8957164,
@@ -33687,6 +33707,11 @@
 "v5|moflesycanek|elmoflestieneunanuevaaventuraahoraacompa": {
 "o": false,
 "t": 1794970580.592559,
+"y": null
+},
+"v5|mogadishu|unosdiplomticosrivalesdecoreadelnorteyco": {
+"o": false,
+"t": 1796540665.125435,
 "y": null
 },
 "v5|moiss|moissfoiumhomemcomumchamadopordeusparali": {
@@ -38559,6 +38584,11 @@
 "t": 1795041730.1597922,
 "y": 2022
 },
+"v5|planetadostubares|emumfuturoprximooderretimentoglacialcobr": {
+"o": false,
+"t": 1796540669.9406064,
+"y": 2016
+},
 "v5|planetasaliengenas|estedocumentalofreceunviajecautivadoratr": {
 "o": false,
 "t": 1794904268.2174423,
@@ -42618,6 +42648,11 @@
 "o": false,
 "t": 1795734265.159776,
 "y": 2007
+},
+"v5|serenadeeinergroenliebe|deramerikanischesngertonycostaistberhmte": {
+"o": false,
+"t": 1796540663.0953617,
+"y": 1959
 },
 "v5|serenathesexplorer|analienarrivesonearthandtriestoseduceall": {
 "o": true,
@@ -50180,7 +50215,7 @@
 "y": 1979
 },
 "v5|theshooting|starringjacknicholsonchinatownacockyyoun": {
-"o": false,
+"o": true,
 "t": 1794861610.527249,
 "y": null
 },
@@ -52839,6 +52874,11 @@
 "t": 1793928431.133444,
 "y": null
 },
+"v5|umhomemdefamlia|jackcampbellumsolteiroconvictoqueh13anos": {
+"o": false,
+"t": 1796540669.9612467,
+"y": 2000
+},
 "v5|umhomemsempassado|noamummoradorderuaquesofredeamnsiaeconst": {
 "o": false,
 "t": 1795071180.6639478,
@@ -53473,6 +53513,11 @@
 "o": false,
 "t": 1795071159.9419568,
 "y": null
+},
+"v5|uncuentodepescadoreslamaldicindelamiringua|unespritufemeninoatraeapescadoresallagoc": {
+"o": false,
+"t": 1796540667.4522347,
+"y": 2025
 },
 "v5|uncuerpoeneltico|unaesposaescondeasuamanteenelticoalhalla": {
 "o": false,
