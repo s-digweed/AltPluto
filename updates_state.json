@@ -716,6 +716,28 @@
   }
  },
  "2026-12-07": {
+  "ca": {
+   "added": [],
+   "removed": [
+    "Pluto TV Hibernation Movies",
+    "Universal Crime",
+    "Universal Action",
+    "Murder, She Wrote",
+    "Pluto TV Advent Calendar",
+    "The Lone Ranger",
+    "Little House on the Prairie"
+   ],
+   "renamed": []
+  },
+  "cl": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
+   ],
+   "renamed": []
+  },
   "es": {
    "added": [
     "Series made in Spain de Pluto TV",
@@ -730,6 +752,15 @@
     "Urgencias médicas de Pluto TV",
     "Pluto TV Cine Navideño",
     "Series made in Spain de Pluto TV"
+   ],
+   "renamed": []
+  },
+  "mx": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
    ],
    "renamed": []
   }
