@@ -717,7 +717,15 @@
  },
  "2026-12-07": {
   "ca": {
-   "added": [],
+   "added": [
+    "Murder, She Wrote",
+    "The Lone Ranger",
+    "Pluto TV Advent Calendar",
+    "Universal Action",
+    "Little House on the Prairie",
+    "Pluto TV Hibernation Movies",
+    "Universal Crime"
+   ],
    "removed": [
     "Pluto TV Hibernation Movies",
     "Universal Crime",
@@ -731,11 +739,20 @@
   },
   "cl": {
    "added": [
-    "Motorvision TV"
-   ],
-   "removed": [
+    "Motorvision TV",
     "Dora, La Exploradora"
    ],
+   "removed": [
+    "Dora, La Exploradora",
+    "Motorvision TV"
+   ],
+   "renamed": []
+  },
+  "de": {
+   "added": [
+    "TV TOTAL"
+   ],
+   "removed": [],
    "renamed": []
   },
   "es": {
@@ -757,11 +774,20 @@
   },
   "mx": {
    "added": [
-    "Motorvision TV"
-   ],
-   "removed": [
+    "Motorvision TV",
     "Dora, La Exploradora"
    ],
+   "removed": [
+    "Dora, La Exploradora",
+    "Motorvision TV"
+   ],
+   "renamed": []
+  },
+  "uk": {
+   "added": [
+    "Paranormal Chronicles"
+   ],
+   "removed": [],
    "renamed": []
   }
  }
