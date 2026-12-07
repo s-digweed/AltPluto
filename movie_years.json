@@ -3494,6 +3494,11 @@
 "t": 1795417947.5659628,
 "y": 2026
 },
+"v5|amorsemescalas|ryanbinghamumespecialistaemdemissescorpo": {
+"o": false,
+"t": 1796649055.327708,
+"y": 2009
+},
 "v5|amorsinescalas|ryanganadordeloscargeorgeclooneyvuelaato": {
 "o": false,
 "t": 1795071172.3267777,
@@ -16949,6 +16954,11 @@
 "t": 1795143958.8954618,
 "y": null
 },
+"v5|elmilagrodecoromoto|en1670seaparecelavirgenmaraauncaciqueind": {
+"o": false,
+"t": 1796649051.1076143,
+"y": null
+},
 "v5|elmilagrodecristo|senarraunahistoriaconmovedoraquetratadeu": {
 "o": false,
 "t": 1795497033.8865693,
@@ -18362,6 +18372,11 @@
 "v5|escuadron201|manuelesunjovenqueseenlistaenelejrcitode": {
 "o": false,
 "t": 1795079767.6450706,
+"y": null
+},
+"v5|escueladerock|jackblackinterpretaaunguitarristacondeli": {
+"o": true,
+"t": 1796648452.9986117,
 "y": null
 },
 "v5|escueladeverano|dosmujeresfundanunaescueladeveranoparajv": {
@@ -36369,6 +36384,11 @@
 "t": 1796522994.3637922,
 "y": null
 },
+"v5|obsesinpeligrosa|mikeesunhombredemedianaedadqueviveenunma": {
+"o": false,
+"t": 1796649051.067733,
+"y": 2020
+},
 "v5|obsesin|simonheredaunacasadecampoalaqueviajacons": {
 "o": false,
 "t": 1794970569.2448637,
@@ -37173,6 +37193,11 @@
 "o": false,
 "t": 1795707116.5545352,
 "y": 1961
+},
+"v5|onegoodturn|apromisethatanorphanwillreceiveamodelcar": {
+"o": false,
+"t": 1796648922.0556052,
+"y": 1955
 },
 "v5|onemoreshot2025|newyearseve1999minniediscoversabottleoft": {
 "o": true,
@@ -38288,6 +38313,11 @@
 "o": false,
 "t": 1794970547.223709,
 "y": null
+},
+"v5|papermoon|ryanonealarbeitetmitseinertochtertatuman": {
+"o": false,
+"t": 1796649044.605386,
+"y": 1973
 },
 "v5|papillon2017|aprisonerdetainedonaremoteislandplotshis": {
 "o": true,
@@ -41359,6 +41389,11 @@
 "t": 1794943142.3496413,
 "y": 1949
 },
+"v5|ridetenderfootride|geneautryinheritsandrunsameatpackingcomp": {
+"o": false,
+"t": 1796648984.5566163,
+"y": 1940
+},
 "v5|rideviremortelle|lorsquejamesunchauffeuruberetsapassagrej": {
 "o": false,
 "t": 1795137787.608465,
@@ -44128,6 +44163,11 @@
 "o": false,
 "t": 1795353249.9590347,
 "y": null
+},
+"v5|skylineainvaso|luzesestranhasdescemsobreacidadedelosang": {
+"o": false,
+"t": 1796649055.2667108,
+"y": 2010
 },
 "v5|skysharks|enlasprofundidadesdelocanorticopermanece": {
 "o": false,

@@ -753,12 +753,16 @@
     "TV TOTAL",
     "MODUS Super Series - Deutsche Woche",
     "CouchZone – The Pluto TV Darts Watch Party",
-    "Star Trek: The Original Series"
+    "Star Trek: The Original Series",
+    "Star Trek: Deep Space Nine"
    ],
    "removed": [
     "TV TOTAL",
     "The Last Flight",
-    "Star Trek: Deep Space Nine"
+    "Star Trek: Deep Space Nine",
+    "MODUS Super Series - Deutsche Woche",
+    "CouchZone – The Pluto TV Darts Watch Party",
+    "Star Trek: The Original Series"
    ],
    "renamed": []
   },
@@ -786,13 +790,33 @@
     "Enquêtes Criminelles",
     "Incroyables Transformations",
     "Zone Interdite",
-    "Les Marseillais"
-   ],
-   "removed": [
+    "Les Marseillais",
     "Ciné Charme by Pluto TV",
     "Sœur Thérèse.com"
    ],
+   "removed": [
+    "Ciné Charme by Pluto TV",
+    "Sœur Thérèse.com",
+    "Les Marseillais",
+    "Ciné Star Trek by Pluto TV",
+    "Enquêtes Criminelles",
+    "Zone Interdite",
+    "Incroyables Transformations",
+    "Turbo"
+   ],
    "renamed": []
+  },
+  "it": {
+   "added": [],
+   "removed": [
+    "Pluto TV Festive Fireplace"
+   ],
+   "renamed": [
+    [
+     "Pluto TV Crackling  Fireplace",
+     "Pluto TV Fireplace"
+    ]
+   ]
   },
   "mx": {
    "added": [
@@ -810,11 +834,17 @@
     "Paradise Hotel: Ny säsong",
     "Top Gear Road Trips",
     "Top Gear Challenge",
-    "Top Gear Classics"
+    "Top Gear Classics",
+    "BBC Lifestyle",
+    "BBC Earth"
    ],
    "removed": [
     "BBC Lifestyle",
-    "BBC Earth"
+    "BBC Earth",
+    "Top Gear Classics",
+    "Top Gear Road Trips",
+    "Paradise Hotel: Ny säsong",
+    "Top Gear Challenge"
    ],
    "renamed": []
   },

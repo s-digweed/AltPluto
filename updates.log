@@ -37,11 +37,15 @@ DE
 Added
 + CouchZone – The Pluto TV Darts Watch Party
 + MODUS Super Series - Deutsche Woche
++ Star Trek: Deep Space Nine
 + Star Trek: The Original Series
 + TV TOTAL
 
 Removed
+- CouchZone – The Pluto TV Darts Watch Party
+- MODUS Super Series - Deutsche Woche
 - Star Trek: Deep Space Nine
+- Star Trek: The Original Series
 - The Last Flight
 - TV TOTAL
 
@@ -49,16 +53,24 @@ Removed
 FR
 
 Added
++ Ciné Charme by Pluto TV
 + Ciné Star Trek by Pluto TV
 + Enquêtes Criminelles
 + Incroyables Transformations
 + Les Marseillais
++ Sœur Thérèse.com
 + Turbo
 + Zone Interdite
 
 Removed
 - Ciné Charme by Pluto TV
+- Ciné Star Trek by Pluto TV
+- Enquêtes Criminelles
+- Incroyables Transformations
+- Les Marseillais
 - Sœur Thérèse.com
+- Turbo
+- Zone Interdite
 
 
 ES
@@ -76,6 +88,15 @@ Removed
 - Series made in Spain de Pluto TV
 - Sobreviví
 - Urgencias médicas de Pluto TV
+
+
+IT
+
+Removed
+- Pluto TV Festive Fireplace
+
+Renamed
+~ Pluto TV Crackling  Fireplace to Pluto TV Fireplace
 
 
 MX
@@ -103,6 +124,8 @@ Removed
 SE
 
 Added
++ BBC Earth
++ BBC Lifestyle
 + Paradise Hotel: Ny säsong
 + Top Gear Challenge
 + Top Gear Classics
@@ -111,6 +134,10 @@ Added
 Removed
 - BBC Earth
 - BBC Lifestyle
+- Paradise Hotel: Ny säsong
+- Top Gear Challenge
+- Top Gear Classics
+- Top Gear Road Trips
 
 
 ========================================
