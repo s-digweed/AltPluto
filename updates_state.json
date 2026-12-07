@@ -718,13 +718,18 @@
  "2026-12-07": {
   "es": {
    "added": [
-    "Series made in Spain de Pluto TV"
+    "Series made in Spain de Pluto TV",
+    "Sobreviví",
+    "Pluto TV Cine Navideño",
+    "Urgencias médicas de Pluto TV",
+    "Doctor Who Christmas"
    ],
    "removed": [
     "Sobreviví",
     "Doctor Who Christmas",
     "Urgencias médicas de Pluto TV",
-    "Pluto TV Cine Navideño"
+    "Pluto TV Cine Navideño",
+    "Series made in Spain de Pluto TV"
    ],
    "renamed": []
   }
