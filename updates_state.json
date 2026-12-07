@@ -839,11 +839,16 @@
    "added": [
     "Top Gear Classics",
     "Top Gear Road Trips",
-    "Top Gear Challenge"
+    "Top Gear Challenge",
+    "BBC Earth",
+    "BBC Lifestyle"
    ],
    "removed": [
     "BBC Lifestyle",
-    "BBC Earth"
+    "BBC Earth",
+    "Top Gear Road Trips",
+    "Top Gear Classics",
+    "Top Gear Challenge"
    ],
    "renamed": []
   },
