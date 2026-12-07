@@ -807,7 +807,9 @@
    "renamed": []
   },
   "it": {
-   "added": [],
+   "added": [
+    "Pluto TV Festive Fireplace"
+   ],
    "removed": [
     "Pluto TV Festive Fireplace"
    ],
@@ -815,6 +817,10 @@
     [
      "Pluto TV Crackling  Fireplace",
      "Pluto TV Fireplace"
+    ],
+    [
+     "Pluto TV Fireplace",
+     "Pluto TV Crackling  Fireplace"
     ]
    ]
   },
