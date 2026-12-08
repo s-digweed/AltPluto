@@ -746,7 +746,9 @@
  },
  "2026-12-08": {
   "br": {
-   "added": [],
+   "added": [
+    "Todo Mundo Odeia o Chris"
+   ],
    "removed": [
     "Todo Mundo Odeia o Chris"
    ],
@@ -754,10 +756,12 @@
   },
   "cl": {
    "added": [
-    "Motorvision TV"
+    "Motorvision TV",
+    "Dora, La Exploradora"
    ],
    "removed": [
-    "Dora, La Exploradora"
+    "Dora, La Exploradora",
+    "Motorvision TV"
    ],
    "renamed": []
   },
