@@ -779,6 +779,18 @@
     "Les Marseillais"
    ],
    "renamed": []
+  },
+  "no": {
+   "added": [
+    "Top Gear Road Trips",
+    "Top Gear Classics",
+    "Top Gear Challenge"
+   ],
+   "removed": [
+    "BBC Earth",
+    "BBC Lifestyle"
+   ],
+   "renamed": []
   }
  }
 }
