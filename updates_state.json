@@ -756,6 +756,21 @@
     "Top Gear Challenge"
    ],
    "renamed": []
+  },
+  "fr": {
+   "added": [
+    "Turbo",
+    "Zone Interdite",
+    "Incroyables Transformations",
+    "Les Marseillais",
+    "Enquêtes Criminelles",
+    "Ciné Star Trek by Pluto TV"
+   ],
+   "removed": [
+    "Ciné Charme by Pluto TV",
+    "Sœur Thérèse.com"
+   ],
+   "renamed": []
   }
  }
 }
