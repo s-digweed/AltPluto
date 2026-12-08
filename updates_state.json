@@ -745,6 +745,22 @@
   }
  },
  "2026-12-08": {
+  "br": {
+   "added": [],
+   "removed": [
+    "Todo Mundo Odeia o Chris"
+   ],
+   "renamed": []
+  },
+  "cl": {
+   "added": [
+    "Motorvision TV"
+   ],
+   "removed": [
+    "Dora, La Exploradora"
+   ],
+   "renamed": []
+  },
   "dk": {
    "added": [
     "BBC Lifestyle",
@@ -784,11 +800,16 @@
    "added": [
     "Top Gear Road Trips",
     "Top Gear Classics",
-    "Top Gear Challenge"
+    "Top Gear Challenge",
+    "BBC Earth",
+    "BBC Lifestyle"
    ],
    "removed": [
     "BBC Earth",
-    "BBC Lifestyle"
+    "BBC Lifestyle",
+    "Top Gear Classics",
+    "Top Gear Road Trips",
+    "Top Gear Challenge"
    ],
    "renamed": []
   }
