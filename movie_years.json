@@ -5119,6 +5119,11 @@
 "t": 1796080270.616645,
 "y": 2012
 },
+"v5|astitchintime|abutchersboybouncesfromoneadventuretoano": {
+"o": true,
+"t": 1796757039.9850771,
+"y": null
+},
 "v5|astorybookchristmas|ifcelesteisgoingtosaveherbusinessandgive": {
 "o": false,
 "t": 1794943142.0025258,
@@ -14079,6 +14084,11 @@
 "t": 1794623057.5250237,
 "y": 2014
 },
+"v5|diebestiederwildnis|texas1878scoutbannonmisstrautdemfriedenm": {
+"o": false,
+"t": 1796757211.178461,
+"y": 1953
+},
 "v5|diebestiederwildnis|vonapachengrogezogenkenntbannondieprophe": {
 "o": false,
 "t": 1795994037.9668913,
@@ -15893,6 +15903,11 @@
 "o": false,
 "t": 1794070750.1091268,
 "y": 2020
+},
+"v5|einhimmlischerplanfrdieliebe|umjasonzuerobernhilfteinebaristabeiseine": {
+"o": false,
+"t": 1796757211.1282117,
+"y": null
 },
 "v5|einhimmlischesweihnachtsgeschenk|derkleinejacobhatnureineneinzigenwunschf": {
 "o": false,
@@ -25459,6 +25474,11 @@
 "t": 1793928404.4605608,
 "y": 1972
 },
+"v5|inschlechtergesellschaft|einjungerkriegsdienstverweigererschliets": {
+"o": false,
+"t": 1796757211.2132664,
+"y": null
+},
 "v5|insectos|unveteranodeguerraparanoicoydesquiciadoq": {
 "o": true,
 "t": 1795345257.7528887,
@@ -27842,6 +27862,11 @@
 "v5|kleineweiewunder|amweihnachtsabendwteteinmagischerschnees": {
 "o": false,
 "t": 1794675336.360601,
+"y": 2005
+},
+"v5|kleineweiewunder|einschneesturmvorweihnachtenverndertdasl": {
+"o": false,
+"t": 1796757211.0720363,
 "y": 2005
 },
 "v5|km31|dosmundosdiferenteseldelosvivosyeldelosm": {
@@ -36569,6 +36594,11 @@
 "t": 1796462070.2536438,
 "y": 2011
 },
+"v5|noseicomoelaconsegue|umexemplodemulhermodernakateequilibrasua": {
+"o": false,
+"t": 1796757226.6287045,
+"y": 2011
+},
 "v5|nosferatu|vampirecountorlokexpressesinterestinanew": {
 "o": false,
 "t": 1794861583.1474643,
@@ -37308,6 +37338,11 @@
 "o": false,
 "t": 1796059637.720872,
 "y": 1987
+},
+"v5|ojerusalem|unahistoriadeamistadentredoshombresunoju": {
+"o": false,
+"t": 1796757220.7459338,
+"y": null
 },
 "v5|ojoporojo|lamadredeunaniaasesinadasallyfieldseplan": {
 "o": true,
@@ -39501,7 +39536,7 @@
 },
 "v5|phantomoftheopera|anacidscarredcomposerherbertlomhashisdwa": {
 "o": true,
-"t": 1793827383.2566826,
+"t": 1796756455.0285037,
 "y": null
 },
 "v5|phantoms|150mortset350disparusdanslapetitevillede": {
@@ -49808,6 +49843,11 @@
 "o": false,
 "t": 1795223561.728356,
 "y": 2021
+},
+"v5|thehumbling|followingabreakdownandsuicideattemptanag": {
+"o": false,
+"t": 1796757123.663952,
+"y": 2014
 },
 "v5|thehunchbackofnotredame|in15thcenturyparisthebrotherofthearchdea": {
 "o": true,
