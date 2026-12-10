@@ -1104,6 +1104,11 @@
 "t": 1795381984.575771,
 "y": 1963
 },
+"v5|acarpenterchristmasromance|awriterretreatstoherfamilysfarmhouseinth": {
+"o": false,
+"t": 1796886050.0440156,
+"y": 2024
+},
 "v5|acasaamaldioada|nestesuspensesobrenaturaldetiraroflegoco": {
 "o": false,
 "t": 1795137810.770087,
@@ -9173,6 +9178,11 @@
 "o": false,
 "t": 1795561483.866168,
 "y": 2009
+},
+"v5|carscopsandcriminals|alookintothespecializedlawenforcementtea": {
+"o": true,
+"t": 1796886257.6248124,
+"y": null
 },
 "v5|cartaparadeus|ummeninoquelutacontraocncerescrevecartas": {
 "o": false,
@@ -22014,6 +22024,11 @@
 "t": 1795011859.5263457,
 "y": 1938
 },
+"v5|goldtownghostriders|geneautrycarriesthelawintoaghostriddengo": {
+"o": false,
+"t": 1796886257.5371258,
+"y": 1953
+},
 "v5|gold|aruthlessglobalcabaloffinancialinvestors": {
 "o": true,
 "t": 1795086287.1999946,
@@ -24913,6 +24928,11 @@
 "o": false,
 "t": 1796142694.9226208,
 "y": 2018
+},
+"v5|illungogiornodelmassacro|quandolosceriffojoewilliamsvieneingiusta": {
+"o": false,
+"t": 1796886284.959255,
+"y": 1968
 },
 "v5|ilmagnificoavventuriero|nellitaliarinascimentalelartistacelliniv": {
 "o": false,
@@ -33472,6 +33492,11 @@
 "v5|maraundderfeuerbringer|die14jhrigeauenseiterinmarafindetherausd": {
 "o": false,
 "t": 1794943165.3714764,
+"y": 2015
+},
+"v5|maraundderfeuerbringer|dievierzehnjhrigemaraisteinhellsichtiges": {
+"o": false,
+"t": 1796886281.8722405,
 "y": 2015
 },
 "v5|marcadoporlamuerte|elpandillerovictorseinfiltraenelimperioc": {
@@ -43774,6 +43799,11 @@
 "t": 1795137784.3463352,
 "y": 1969
 },
+"v5|samwhiskey|welcometoamericaswildandverywackywestbur": {
+"o": false,
+"t": 1796886257.6904492,
+"y": 1969
+},
 "v5|sanandreasmegasesmo|loscientficosdescubrenalgohorribleelgran": {
 "o": false,
 "t": 1794904277.77659,
@@ -44357,6 +44387,11 @@
 "v5|secretosquematan|unaanimadoradelaescuelasecundariasospech": {
 "o": true,
 "t": 1794942930.480669,
+"y": null
+},
+"v5|secretpeople|mariameetsanoldlovelouiswhohasbecomearad": {
+"o": false,
+"t": 1796886234.2265058,
 "y": null
 },
 "v5|secretsatthelake|unaodespusdequesumaridoysusdoshijosfalle": {
@@ -51319,6 +51354,11 @@
 "t": 1796844721.1128438,
 "y": 1947
 },
+"v5|theluckyones|threesoldiersrachelmcadamstimrobbinsmich": {
+"o": false,
+"t": 1796886257.4995353,
+"y": 2008
+},
 "v5|theluckytexan|jerrymasonayoungtexanandjakebensonanoldr": {
 "o": false,
 "t": 1794861608.5332763,
@@ -53700,7 +53740,7 @@
 "y": null
 },
 "v5|tierradepolicias|eldirectordefordvsferrarijuntaaunelencod": {
-"o": false,
+"o": true,
 "t": 1795971964.2091238,
 "y": null
 },
@@ -55373,6 +55413,11 @@
 "o": false,
 "t": 1795013431.2748542,
 "y": null
+},
+"v5|umnatalbompracachorro|quandoseupaiconsegueumempregoemnovayorkb": {
+"o": false,
+"t": 1796886288.523762,
+"y": 2012
 },
 "v5|umnatalbrilhante|umnovovizinhodecidecolocartantasluzesden": {
 "o": false,
@@ -58048,6 +58093,11 @@
 "o": false,
 "t": 1793999780.0989199,
 "y": null
+},
+"v5|weihnachtenimherzen|einunerwartetergastunddierettungeinesgem": {
+"o": false,
+"t": 1796886281.809317,
+"y": 2019
 },
 "v5|weihnachtenimwildenwesten|ebenezeristeingrundbesitzerausdemwildenw": {
 "o": false,
