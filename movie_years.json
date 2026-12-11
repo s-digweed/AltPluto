@@ -2484,6 +2484,11 @@
 "t": 1794943173.1037827,
 "y": 2003
 },
+"v5|alexandeve|dergriechischorthodoxelehreralexverliebt": {
+"o": false,
+"t": 1797023053.0458882,
+"y": 2015
+},
 "v5|alexandrasproject|steveatoutpourtreheureuxunefemmeaimanted": {
 "o": false,
 "t": 1795662757.9748104,
@@ -3661,7 +3666,7 @@
 },
 "v5|amscaradeferro|pelaprimeiravezaslendasdocinemaarnoldsch": {
 "o": false,
-"t": 1794257888.4663801,
+"t": 1797023058.5214984,
 "y": null
 },
 "v5|amsicadosilncio|umfilmebiogrficosobreotenoremsicoitalian": {
@@ -3822,6 +3827,11 @@
 "v5|angelfallsanovelholiday|bookeditorhannahmustworkwithformerrivalr": {
 "o": false,
 "t": 1794861609.442277,
+"y": 2019
+},
+"v5|angelfallseinebilderbuchweihnacht|einelektorinundihrrivalebekommenhilfevon": {
+"o": false,
+"t": 1797023053.020153,
 "y": 2019
 },
 "v5|angelfallseinebilderbuchweihnacht|hannaharbeitetalsbuchredakteurininangelf": {
@@ -10699,6 +10709,11 @@
 "t": 1793928431.40572,
 "y": 2012
 },
+"v5|clean|dopoaverchiusoconilsuopassatocleancercad": {
+"o": false,
+"t": 1797023055.501845,
+"y": 2022
+},
 "v5|clerksiii|aftersufferingamassiveheartattackrandale": {
 "o": false,
 "t": 1796423972.3830035,
@@ -14633,6 +14648,11 @@
 "o": false,
 "t": 1795208674.8494627,
 "y": 2012
+},
+"v5|diejagdnachderheiligenlanze|eiksuchtnacheinemverschwundenenforschera": {
+"o": false,
+"t": 1797023053.080725,
+"y": 2010
 },
 "v5|diejungenvonderpaulstrae|daslebenistkeinkinderspielrundumeinengro": {
 "o": false,
@@ -48994,6 +49014,11 @@
 "t": 1794095300.5605736,
 "y": 2014
 },
+"v5|theapartment|jacklemmonshirleymaclaineandfredmacmurra": {
+"o": false,
+"t": 1797023063.461221,
+"y": null
+},
 "v5|theapeman|acrazedscientistaccidentallyturnshimself": {
 "o": true,
 "t": 1795208632.9220598,
@@ -58683,6 +58708,11 @@
 "o": false,
 "t": 1796909159.4040332,
 "y": null
+},
+"v5|weihnachtennachma|eineautorindiegelogenhatmussversuchenihr": {
+"o": false,
+"t": 1797023053.0604188,
+"y": 1945
 },
 "v5|weihnachtennachma|einzeitungskolumnistmussdengastgeberfrei": {
 "o": false,
