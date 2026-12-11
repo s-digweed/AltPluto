@@ -6929,6 +6929,11 @@
 "t": 1795324983.7025518,
 "y": null
 },
+"v5|besuchvoneinemkleinenplaneten|weildiemenschenihnneugierigmachenparktle": {
+"o": false,
+"t": 1796973397.9044967,
+"y": null
+},
 "v5|bettyecoretta|estrelandomaryjbligeeangelabassettcorett": {
 "o": false,
 "t": 1794970598.333088,
@@ -13703,6 +13708,11 @@
 "o": false,
 "t": 1794095324.1300857,
 "y": 2002
+},
+"v5|dermannderweihnachtenrettete|einspielzeugherstellerkmpftimerstenweltk": {
+"o": false,
+"t": 1796973397.748147,
+"y": null
 },
 "v5|dermannihrertrume|alsmetzgerleovoneinemangelausflugzurckke": {
 "o": false,
@@ -22664,6 +22674,11 @@
 "t": 1796576745.9932399,
 "y": null
 },
+"v5|gunmanofavemaria|generalcarascokehrtnachdemendedeskrieges": {
+"o": false,
+"t": 1796973397.6932106,
+"y": null
+},
 "v5|gunman|jimterrieresunaespainternacionalquehasid": {
 "o": false,
 "t": 1794970575.7056615,
@@ -25574,6 +25589,11 @@
 "t": 1795483434.725407,
 "y": 2016
 },
+"v5|implacvel|umcriminosobuscasevingardequemotransform": {
+"o": false,
+"t": 1796973411.8315315,
+"y": 2019
+},
 "v5|implanted|sarahausbrooklynlsstsichdenlexxnanochipi": {
 "o": false,
 "t": 1796613464.3882706,
@@ -27199,6 +27219,11 @@
 "t": 1794861397.1966734,
 "y": null
 },
+"v5|jimmyneutrondermutigeerfinder|mittenindernachtfliegenaliensihreufoszur": {
+"o": false,
+"t": 1796973397.7983682,
+"y": 2001
+},
 "v5|jimmyp|enoroligindianveteranbildarenexceptionel": {
 "o": false,
 "t": 1795368008.4054098,
@@ -28687,6 +28712,11 @@
 "v5|kurtcobaintodeinerikone|20jahrenachdemtoddesnirvanasngerskurtcob": {
 "o": false,
 "t": 1795013378.4961004,
+"y": 2015
+},
+"v5|kurtcobaintodeinerikone|tomgranteinprivatdetektivdereinstvoncour": {
+"o": false,
+"t": 1796973397.8462055,
 "y": 2015
 },
 "v5|laabduccindelascolinaselincidentezetareticuli|seexploraelsecuestrodebarneyybettyhillye": {
@@ -52514,6 +52544,11 @@
 "t": 1795698059.746076,
 "y": null
 },
+"v5|theprofessor|afterlearninghehassixmonthstoliveacolleg": {
+"o": true,
+"t": 1796973313.985677,
+"y": 2019
+},
 "v5|thepromisewujidiereiterderwinde|daskleineverwaistemdchenqingchenggehtaus": {
 "o": false,
 "t": 1795041752.3447676,
@@ -59887,6 +59922,11 @@
 "v5|zaubereinerfinnischenweihnacht|diegeschichteeinerfamiliedieihrglckwhren": {
 "o": false,
 "t": 1794095324.1144564,
+"y": null
+},
+"v5|zaubereinerfinnischenweihnacht|fnfkinderversuchenvorweihnachtenihrenver": {
+"o": false,
+"t": 1796973397.6202745,
 "y": null
 },
 "v5|zaubereinerweihnachtsnacht|dernordpoldieheimatdesweihnachtsmannesst": {
