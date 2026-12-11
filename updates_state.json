@@ -485,5 +485,37 @@
    ],
    "renamed": []
   }
+ },
+ "2026-12-11": {
+  "de": {
+   "added": [],
+   "removed": [
+    "South Park: Halloween"
+   ],
+   "renamed": []
+  },
+  "dk": {
+   "added": [
+    "Love Triangle Australia"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "no": {
+   "added": [
+    "Love Triangle Australia",
+    "Deal or No Deal Island"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "se": {
+   "added": [
+    "Love Triangle Australia",
+    "Deal or No Deal Island"
+   ],
+   "removed": [],
+   "renamed": []
+  }
  }
 }
