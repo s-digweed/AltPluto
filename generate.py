@@ -503,6 +503,31 @@ SPORTS_NAME_RE = re.compile(
 
 FILLER_SUB_RE = re.compile(r"^(Episode|Episodio|Épisode|Folge|Afsnit|Episódio)\s*\d+$", re.I)
 
+# Sub-titles that are only an episode number ("Episode 5", "Avsnitt 12", "Temporada 1, Episodio 3",
+# "Pingu EP 12", "Acorralada: Episodio 4"): pointless next to the S/E badge, so they go when
+# there IS an S/E. A double ("Episode 3 & 4") instead turns the badge into "S01 E03-04".
+_EPW = (r"(?:episodes?|episodios?|épisodes?|episódios?|avsnitt|afsnit|folge|aflevering|jakso|odcinek"
+        r"|cap[ií]tulos?|kapitel|eps?\.?)")
+_SEASONW = r"(?:season|saison|temporada|serie|staffel|stagione|säsong|sæson|sesong|kausi)"
+EPNUM_SUB_RE = re.compile(
+    rf"^\s*(?:(?P<show>.+?)\s*[:\-–—]?\s+)??(?:{_SEASONW}\s*\d+\s*[,:\-]?\s*)?{_EPW}\s*:?\s*#?\s*"
+    rf"(?P<a>\d+)(?:\s*(?:&|and|y|e|og|och|und|et|-|–|/)\s*(?P<b>\d+))?\s*$", re.I)
+# Pluto's own promo/card blocks ("Pluto TV Hibernation Movies", "Ciné Charme by Pluto TV",
+# "Fillers Pluto TV ES"): their S/E is filler.
+PLUTO_BLOCK_RE = re.compile(r"\bpluto\s*tv\b", re.I)
+
+
+def epnum_sub(subtitle, title):
+    """-> (first, second) if the sub-title is only an episode number (second None unless a
+    double), else None. A leading show name only counts if it is the programme's own title."""
+    m = EPNUM_SUB_RE.match(subtitle or "")
+    if not m:
+        return None
+    show = (m.group("show") or "").strip(" :-–—").lower()
+    if show and show != (title or "").strip().lower():
+        return None
+    return int(m.group("a")), (int(m.group("b")) if m.group("b") else None)
+
 
 def build_region(region, xff):
     print(f"==> live {region}")
@@ -609,16 +634,33 @@ def build_region(region, xff):
                 p += f'<title lang="en">{esc(add_year(shown, yr))}</title>'
             else:
                 p += f'<title lang="en">{esc(shown)}</title>'
-                if subtitle and subtitle != title:
-                    p += f'<sub-title lang="en">{esc(subtitle)}</sub-title>'
+                if PLUTO_BLOCK_RE.search(title) or PLUTO_BLOCK_RE.search(shown):
+                    season = number = None                # Pluto promo/card block: filler S/E
+                    if PLUTO_BLOCK_RE.search(subtitle) or re.search(r"daytime card", subtitle, re.I):
+                        subtitle = ""                     # card name as sub-title ("… - Daytime Card 30min")
                 # season 1 is only decoded for proper episodes (with an episode title):
                 # untitled weekly news/talk shows can genuinely be past episode 100
                 if (isinstance(season, int) and isinstance(number, int) and season > 0
                         and (season >= 2 or subtitle)):
                     number = fix_episode_number(season, number, _nums.get((cid, title, season)))
-                if (isinstance(season, int) and isinstance(number, int) and season > 0
-                        and number > 0 and cid not in placeholder_cids):
-                    p += f'<episode-num system="onscreen">S{season:02d} E{number:02d}</episode-num>'
+                has_se = (isinstance(season, int) and isinstance(number, int) and season > 0
+                          and number > 0 and cid not in placeholder_cids)
+                ep_label = f"E{number:02d}" if has_se else ""
+                if has_se:
+                    en = epnum_sub(subtitle, title)
+                    if en:                                # "Episode 5" next to S/E: pointless
+                        a, b = en
+                        if b and a == season * 100 + number and b > a:   # "Episode 305 & 306" = S03
+                            a, b = a - season * 100, b - season * 100
+                        if b and a == number and b > a:
+                            ep_label = f"E{a:02d}-{b:02d}"    # double: S01 E03-04
+                            subtitle = ""
+                        elif not b:
+                            subtitle = ""
+                if subtitle and subtitle != title:
+                    p += f'<sub-title lang="en">{esc(subtitle)}</sub-title>'
+                if has_se:
+                    p += f'<episode-num system="onscreen">S{season:02d} {ep_label}</episode-num>'
                     p += f'<episode-num system="xmltv_ns">{season - 1}.{number - 1}.</episode-num>'
             if desc:
                 p += f'<desc lang="en">{esc(desc)}</desc>'
