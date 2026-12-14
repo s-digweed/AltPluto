@@ -3404,6 +3404,11 @@
 "t": 1795136457.99153,
 "y": 2015
 },
+"v5|americanwarships2|nachdemabsturzvonairforceoneimbermudadre": {
+"o": false,
+"t": 1797218471.2596152,
+"y": 2014
+},
 "v5|americanwarships|quandounaflottadimisteriosenavidichiarag": {
 "o": false,
 "t": 1795231480.7054448,
@@ -4909,6 +4914,11 @@
 "t": 1795195379.2830434,
 "y": 2017
 },
+"v5|arsenal|quandmikeytoujoursfourrdanslesmauvaispla": {
+"o": false,
+"t": 1797218474.2888098,
+"y": null
+},
 "v5|arsenal|ummafiososulistatentaresgatarseuirmosequ": {
 "o": false,
 "t": 1795214445.7242365,
@@ -5948,6 +5958,11 @@
 "o": false,
 "t": 1795375561.3804662,
 "y": null
+},
+"v5|awar|adanishcommanderpilouasbkfacesacourtroom": {
+"o": false,
+"t": 1797218321.612231,
+"y": 2015
 },
 "v5|aweddingwonderland|lamorevienemessoallaprovaquandoipreparat": {
 "o": false,
@@ -10828,6 +10843,11 @@
 "o": false,
 "t": 1795367840.1716077,
 "y": 2009
+},
+"v5|cityofgold|imperuanischendschungelerwachtaufeinemku": {
+"o": false,
+"t": 1797218471.1667886,
+"y": null
 },
 "v5|cityoflies|agrippingcrimethrillerabouttheinfamousun": {
 "o": false,
@@ -18487,6 +18507,11 @@
 "v5|elrochodertter|diefamiliesorensonwurdeangeblichvonangeh": {
 "o": false,
 "t": 1794533422.1627955,
+"y": 1966
+},
+"v5|elrochodertter|elrojorchtdasmassakeranseinerfamiliedurc": {
+"o": false,
+"t": 1797218471.351098,
 "y": 1966
 },
 "v5|elrostroimpenetrable|traselatracoaunbancofronterizojohnnyroes": {
@@ -41639,6 +41664,11 @@
 "t": 1795137499.0762992,
 "y": null
 },
+"v5|play|anastuteobservationbasedonrealcasesofbul": {
+"o": false,
+"t": 1797218177.1807718,
+"y": 2011
+},
 "v5|plazadelasoledad|trabajadorassexualesmayoresbuscandignida": {
 "o": false,
 "t": 1794402870.4376516,
@@ -45608,6 +45638,11 @@
 "o": false,
 "t": 1795554361.898727,
 "y": 1988
+},
+"v5|sdlichdeshimmelswestlichderhlle|weihnachten1907sorgtmarshalvalentinecase": {
+"o": false,
+"t": 1797218471.0648444,
+"y": 2000
 },
 "v5|se7en|gluttonygreedslothenvywrathpridelustever": {
 "o": false,
@@ -50708,6 +50743,11 @@
 "o": false,
 "t": 1796000767.1177523,
 "y": 2009
+},
+"v5|thecollector|thecollectorflgeropphistorientilhndverke": {
+"o": false,
+"t": 1797218500.6248763,
+"y": null
 },
 "v5|thecolony|bajolasuperficieheladalossobrevivientesd": {
 "o": false,
@@ -60053,6 +60093,11 @@
 "o": false,
 "t": 1794069232.8628545,
 "y": 2013
+},
+"v5|wescravenpresentsdracula2000|dermeisterdeshorrorswescravenprsentierte": {
+"o": false,
+"t": 1797218470.9713504,
+"y": null
 },
 "v5|wescravenpresentsdracula2000|elmaestrodelterrorwescravenpresentaunaad": {
 "o": true,
