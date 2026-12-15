@@ -8329,6 +8329,11 @@
 "t": 1795093905.428634,
 "y": 2017
 },
+"v5|braindead|ascientistiscaughtinanightmarewhenapower": {
+"o": false,
+"t": 1797346864.3445485,
+"y": 1990
+},
 "v5|bramstokersvanhelsing|england1897vanhelsingreceivesaletterrequ": {
 "o": false,
 "t": 1796339092.6086302,
@@ -41359,6 +41364,11 @@
 "t": 1794904000.4303796,
 "y": 2015
 },
+"v5|paytheghost|hauntedbyeerieimagesandunexplainablemess": {
+"o": false,
+"t": 1797348249.0268693,
+"y": 2015
+},
 "v5|pazziedamore|personalshopperchristaisanexpertatwhatma": {
 "o": false,
 "t": 1795287863.8435688,
@@ -47079,6 +47089,11 @@
 "t": 1797296658.834202,
 "y": 2015
 },
+"v5|sicosexual|cuandodescubrelainfidelidaddesunovioelco": {
+"o": false,
+"t": 1797348450.4446151,
+"y": 2022
+},
 "v5|sidbythosewhoreallyknewhim|theshockinginsidestoryofsidviciousastold": {
 "o": false,
 "t": 1794943117.7847142,
@@ -48663,6 +48678,11 @@
 "o": false,
 "t": 1795041710.442455,
 "y": 1990
+},
+"v5|stateofmind|eingefngnislehrerergrndetdiemotiveeinesj": {
+"o": false,
+"t": 1797348435.1978133,
+"y": 2003
 },
 "v5|stateofmind|weilder16jhrigelelandeinenjungenerstoche": {
 "o": false,
@@ -51699,6 +51719,11 @@
 "t": 1795013025.9383621,
 "y": 2016
 },
+"v5|theduel|atexasrangerliamhemsworthinvestigatesase": {
+"o": false,
+"t": 1797346864.222374,
+"y": 2016
+},
 "v5|theduel|autexasen1887lerangerkingstonestenvoyenq": {
 "o": false,
 "t": 1795561485.2019763,
@@ -52216,7 +52241,7 @@
 },
 "v5|theghostoffrankenstein|shepherdigorrescuesthemonsterfromasulfur": {
 "o": true,
-"t": 1794357860.4421587,
+"t": 1797346864.4740303,
 "y": null
 },
 "v5|theghostofsierradecobre|anheiressenlistsaparanormalinvestigatort": {
