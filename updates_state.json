@@ -144,6 +144,23 @@
   }
  },
  "2026-12-15": {
+  "de": {
+   "added": [
+    "Beauty and the Beast"
+   ],
+   "removed": [
+    "The Librarians"
+   ],
+   "renamed": []
+  },
+  "dk": {
+   "added": [
+    "Say yes to the dress",
+    "Grænseløst forelsket"
+   ],
+   "removed": [],
+   "renamed": []
+  },
   "es": {
    "added": [],
    "removed": [
@@ -154,6 +171,14 @@
   "fr": {
    "added": [
     "BBC Earth"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "no": {
+   "added": [
+    "Say yes to the dress",
+    "Første date"
    ],
    "removed": [],
    "renamed": []
