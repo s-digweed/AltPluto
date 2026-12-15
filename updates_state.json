@@ -142,5 +142,28 @@
    "removed": [],
    "renamed": []
   }
+ },
+ "2026-12-15": {
+  "es": {
+   "added": [],
+   "removed": [
+    "El último tema"
+   ],
+   "renamed": []
+  },
+  "fr": {
+   "added": [
+    "BBC Earth"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "uk": {
+   "added": [],
+   "removed": [
+    "A New Life in the Sun"
+   ],
+   "renamed": []
+  }
  }
 }
