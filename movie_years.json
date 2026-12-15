@@ -12034,6 +12034,11 @@
 "t": 1794904255.773574,
 "y": null
 },
+"v5|covermelho|sobreumcokelpiecarismticoqueuniuumacomun": {
+"o": false,
+"t": 1797340703.4365118,
+"y": null
+},
 "v5|cowards|historiadedoschavalesdesecundariaunolavc": {
 "o": false,
 "t": 1795071161.8121874,
@@ -12977,6 +12982,11 @@
 "v5|dashorrorhausvongloucester|vorber25jahrenwurdegrobritannienvoneiner": {
 "o": false,
 "t": 1796691850.6280305,
+"y": null
+},
+"v5|dasistdieliebedermatrosen|daeintelegrafenbeamterkeinegutensprachke": {
+"o": false,
+"t": 1797340685.2312684,
 "y": null
 },
 "v5|dasjngstegericht|getriebenvondersuchenachgerechtigkeitbew": {
@@ -20054,6 +20064,11 @@
 "t": 1795116028.0818422,
 "y": 2015
 },
+"v5|everly|unamujersecuestradaenfrentaasesinosmient": {
+"o": false,
+"t": 1797340696.6489341,
+"y": 2015
+},
 "v5|everybodysfine|alsfrankgoodesdenirokindereinfamilienwie": {
 "o": false,
 "t": 1794904251.2173328,
@@ -24444,6 +24459,11 @@
 "t": 1795266060.0043235,
 "y": 1962
 },
+"v5|hellontheborder|aformerslavebecomesthefirstblackdeputyus": {
+"o": false,
+"t": 1797339659.8977194,
+"y": 2019
+},
 "v5|helloworld|akyotonellanno2027iltimidostudentedelles": {
 "o": false,
 "t": 1795281391.9901795,
@@ -26563,6 +26583,11 @@
 "o": false,
 "t": 1795195583.3347719,
 "y": 2012
+},
+"v5|inconceivable|angeladevelopsafriendshipwithamysterious": {
+"o": true,
+"t": 1797340564.4692361,
+"y": null
 },
 "v5|inconscientes|enlabarcelonadelosaos10unamujerembarazad": {
 "o": false,
@@ -31624,6 +31649,11 @@
 "t": 1794297665.9598446,
 "y": 1968
 },
+"v5|laufumdeinleben|ungewhnlichpolitischeritalowesternklassi": {
+"o": false,
+"t": 1797340685.1338887,
+"y": 1968
+},
 "v5|laughterinparadise|whenaplayfulmillionairediesheleavesasurp": {
 "o": false,
 "t": 1796821909.9516022,
@@ -36039,6 +36069,11 @@
 "t": 1795641905.6290126,
 "y": null
 },
+"v5|miedoprofundo|untranquilopaseoenboteseconvierteenunalu": {
+"o": false,
+"t": 1797340696.7474473,
+"y": null
+},
 "v5|mieledidonna|lagiovaneeingenuaannieentrainunhotelperp": {
 "o": false,
 "t": 1795835158.5696254,
@@ -39673,6 +39708,11 @@
 "o": false,
 "t": 1795281401.9006343,
 "y": 2022
+},
+"v5|omiadodogato|em1924omagnatadamdiawilliamrandolphhears": {
+"o": false,
+"t": 1797340703.232883,
+"y": 2002
 },
 "v5|omicidiaculverdrive|ahappycoupleslifeturnsupsidedownwhentheh": {
 "o": false,
@@ -45064,6 +45104,11 @@
 "t": 1795179653.8256671,
 "y": 2016
 },
+"v5|ruido|duranteunacenaelanfitrinesasesinadocinco": {
+"o": false,
+"t": 1797340696.4817872,
+"y": null
+},
 "v5|ruinen|einpaarfreundefindensichineinemkampfumle": {
 "o": false,
 "t": 1794861639.7942066,
@@ -45413,6 +45458,11 @@
 "o": false,
 "t": 1794032344.3103416,
 "y": 2004
+},
+"v5|salazul|unarelacindeparejatxicahacequeconniecrea": {
+"o": false,
+"t": 1797340696.5681937,
+"y": 2023
 },
 "v5|salelviajeadamasco|venganzaredencinasesinatoestaepopeyaleda": {
 "o": false,
@@ -46564,6 +46614,11 @@
 "t": 1795764134.880477,
 "y": null
 },
+"v5|sexosemcompromisso|umahilriahistriasobreemmaeadamqueconcord": {
+"o": false,
+"t": 1797340703.3573081,
+"y": 2011
+},
 "v5|sexualmalice|awomansstormyextramaritalaffairwithamale": {
 "o": true,
 "t": 1795079658.8251123,
@@ -47088,6 +47143,11 @@
 "o": true,
 "t": 1795287660.8456295,
 "y": null
+},
+"v5|silentnightdeadlynight3betterwatchout|rickycaldwellthesantaclauskillerisrevive": {
+"o": true,
+"t": 1797339660.1267822,
+"y": 1989
 },
 "v5|silentnight|onchristmaseveamanwitnessesthedeathofhis": {
 "o": false,
@@ -50748,6 +50808,11 @@
 "o": false,
 "t": 1794943172.5174966,
 "y": 1968
+},
+"v5|thebouncer|abounceragreestohelpinterpolhuntdownacri": {
+"o": true,
+"t": 1797340564.6182806,
+"y": null
 },
 "v5|thebounty|thestoryofa1789mutinyonthehmsbountyinwhi": {
 "o": false,
