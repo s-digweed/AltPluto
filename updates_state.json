@@ -182,7 +182,9 @@
    "added": [
     "South Park: Holiday Collection"
    ],
-   "removed": [],
+   "removed": [
+    "South Park: Holiday Collection"
+   ],
    "renamed": []
   },
   "no": {
@@ -195,6 +197,14 @@
   "se": {
    "added": [
     "South Park: Holiday Collection"
+   ],
+   "removed": [],
+   "renamed": []
+  },
+  "us": {
+   "added": [
+    "Weeds & Nurse Jackie",
+    "Murdoch Mysteries"
    ],
    "removed": [],
    "renamed": []
