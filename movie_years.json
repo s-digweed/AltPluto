@@ -4559,6 +4559,11 @@
 "t": 1795013405.8325746,
 "y": 2014
 },
+"v5|apocalyptoesp|cuandoelreinomayaestalbordedelcolapsounj": {
+"o": true,
+"t": 1797678056.0150619,
+"y": null
+},
 "v5|apollo18|iflgedeamerikanskemyndighedervarapollo17": {
 "o": false,
 "t": 1795223791.9559247,
@@ -13204,6 +13209,11 @@
 "t": 1794904248.1937346,
 "y": 2000
 },
+"v5|dasduellinderverbotenenstadt|whrenddermingdynastiefordertderschwertme": {
+"o": false,
+"t": 1797678346.3706167,
+"y": 2000
+},
 "v5|daserstaunlichelebendeswaltermitty|dannykayespieltdierolleeinersanftmtigenm": {
 "o": false,
 "t": 1795166626.3048644,
@@ -19141,7 +19151,7 @@
 },
 "v5|elsecretodeeltexano|narranlasaventurasdeunjusticieroapodadoe": {
 "o": false,
-"t": 1795079767.9541419,
+"t": 1797678351.7871764,
 "y": null
 },
 "v5|elsecretodelamansin|unaeconomistadexitoenwallstreetregresaai": {
@@ -33886,7 +33896,7 @@
 },
 "v5|losbandidos|tresbandidosmexicanoshuyendelosfranceses": {
 "o": false,
-"t": 1794970570.9527714,
+"t": 1797678351.8689106,
 "y": null
 },
 "v5|losbarbarosdelnorte|oliviafulletvaenbuscadesuhermanoantonioq": {
@@ -45219,6 +45229,11 @@
 "t": 1795497033.7926395,
 "y": 2005
 },
+"v5|revolver|hotshotgamblerjakegreenspendssevenyearsi": {
+"o": false,
+"t": 1797678285.0068996,
+"y": 2005
+},
 "v5|revolver|jakegreenerprofessionelspillehajogenafte": {
 "o": false,
 "t": 1797203440.9381633,
@@ -48571,7 +48586,7 @@
 },
 "v5|snowden|manuseterbasertpbkenethesnowdenfilesthei": {
 "o": false,
-"t": 1795079780.2867107,
+"t": 1797678357.7636101,
 "y": null
 },
 "v5|snowedinforchristmas|kaleyanaupairfindsherselfunabletoreturnh": {
@@ -51888,6 +51903,11 @@
 "o": false,
 "t": 1794861387.167789,
 "y": 1956
+},
+"v5|thebrothersgrimm|itinerantconmenmattdamonheathledgerbecom": {
+"o": false,
+"t": 1797678315.394252,
+"y": 2005
 },
 "v5|thebuccaneer|generalandrewjacksonsdependenceonthehelp": {
 "o": false,
@@ -60461,7 +60481,7 @@
 },
 "v5|vcandrewsdarkangel|heavenhasfinallyfoundthenewlifeshealways": {
 "o": true,
-"t": 1794861609.1929345,
+"t": 1797678315.3396666,
 "y": null
 },
 "v5|vcandrewsdawnmidnightwhispers|afterthetragicdeathsofdawnandjimmychrist": {
