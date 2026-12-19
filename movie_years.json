@@ -134,6 +134,11 @@
 "t": 1795079759.053115,
 "y": null
 },
+"v5|11h14|desincidentsapparemmentsansrapportsemble": {
+"o": false,
+"t": 1797642587.0807939,
+"y": 2004
+},
 "v5|11septembre|cinqpersonnessontbloquesdansunascenseurd": {
 "o": false,
 "t": 1795013385.5818295,
@@ -1808,6 +1813,11 @@
 "o": false,
 "t": 1796022848.862572,
 "y": 2005
+},
+"v5|aespivermelha|histriaenvolventedeumadasespismaisdurado": {
+"o": false,
+"t": 1797642597.7141533,
+"y": null
 },
 "v5|aexploso|kaneconseguiueliminarossistemasdesuporte": {
 "o": false,
@@ -11789,6 +11799,11 @@
 "t": 1796454361.0928473,
 "y": 2021
 },
+"v5|conduireoumourir|lorsquechefapprendquesafamilleseraexpuls": {
+"o": false,
+"t": 1797642587.0111253,
+"y": 2020
+},
 "v5|conduoperigosa|umexpilotodecorridasequestradoporumladro": {
 "o": false,
 "t": 1794970594.5258327,
@@ -12253,6 +12268,11 @@
 "o": false,
 "t": 1795231518.0767744,
 "y": null
+},
+"v5|countyline|sheriffenochmarinkrsveteranenaldenrockwe": {
+"o": false,
+"t": 1797642605.6340446,
+"y": 2017
 },
 "v5|coupdefoudrepournol|wendyarrivebostonafindefairecarriredansl": {
 "o": false,
@@ -14966,7 +14986,7 @@
 },
 "v5|detourfuoricontrollo|quandodennyeilsuoamicoziggydecidonoditen": {
 "o": false,
-"t": 1794970557.0502257,
+"t": 1797642590.7383645,
 "y": null
 },
 "v5|detroit|duringthe1967detroitriotsagroupofroguepo": {
@@ -31349,6 +31369,11 @@
 "t": 1793928404.5755506,
 "y": 2013
 },
+"v5|langlebecharliecountryman|nachdemtodseinermutterreistcharlienachbu": {
+"o": false,
+"t": 1797642585.2848794,
+"y": 2013
+},
 "v5|laniaqueseescap|unamujerqueseescapdeunasesinoenseriecuan": {
 "o": true,
 "t": 1795784468.3384643,
@@ -32143,6 +32168,11 @@
 "o": false,
 "t": 1795041760.6643174,
 "y": null
+},
+"v5|lasvengadorasdegrimmtiemposdeguerra|cuandorumpelstiltskintratadeapoderarsede": {
+"o": false,
+"t": 1797642589.0625412,
+"y": 2018
 },
 "v5|latalpa2|duecorpisonostatitrovatinelbagagliaiodiu": {
 "o": false,
@@ -43816,7 +43846,7 @@
 },
 "v5|queassimsejatrinity|umaventureiroprotegeumgarotoqueherdouumt": {
 "o": false,
-"t": 1795013432.7255077,
+"t": 1797642597.7608442,
 "y": null
 },
 "v5|quebrandocorrentes|apsperderseupaiepresenciarcenashorrveise": {
@@ -44969,6 +44999,11 @@
 "t": 1795389722.2673564,
 "y": 2011
 },
+"v5|retribution|abankexecutivereceivesabombthreatwhiledr": {
+"o": false,
+"t": 1797642054.4859304,
+"y": 2023
+},
 "v5|retribution|abankexecutivereceivesawarningthattherei": {
 "o": true,
 "t": 1797598863.3701756,
@@ -45746,7 +45781,7 @@
 },
 "v5|roswelllaverdadnorevelada|elcomandantejessemarcelinvestigaextraose": {
 "o": false,
-"t": 1795013393.3843527,
+"t": 1797642589.1349416,
 "y": null
 },
 "v5|rotadefuga3oresgate|depoisdesercontratadopararesgatarafilhad": {
@@ -46556,7 +46591,7 @@
 },
 "v5|savingprivateperez|notoriousgangsterjulianperezanswerstonoo": {
 "o": true,
-"t": 1794861387.8374639,
+"t": 1797642054.6037495,
 "y": null
 },
 "v5|savingwinston|atroubledteenisforcedtoleaveherlifeofcri": {
@@ -48067,6 +48102,11 @@
 "v5|sinister|ellisonethanhawkegiornalistaescrittoreca": {
 "o": false,
 "t": 1794943172.5989392,
+"y": 2012
+},
+"v5|sinister|forfatterenellisonethanhawkeskriverkrimi": {
+"o": false,
+"t": 1797642602.6976273,
 "y": 2012
 },
 "v5|sinley|shialabeouftomhardyyjessicachastainprota": {
@@ -55474,6 +55514,11 @@
 "t": 1795202779.9733324,
 "y": null
 },
+"v5|thesalesman|emadogranablivertvungetudafdereslejlighe": {
+"o": false,
+"t": 1797642609.0583444,
+"y": null
+},
 "v5|thesaltoftheearth|wimwendersdoconthephotographersebastiaos": {
 "o": false,
 "t": 1794861582.5462782,
@@ -57801,7 +57846,7 @@
 },
 "v5|troll2|trollsliveinthewoodsaroundnibogandfeedon": {
 "o": true,
-"t": 1795041780.416008,
+"t": 1797642602.7932887,
 "y": null
 },
 "v5|trollie|maxpasselesfteschezsagrandmrequiluiracon": {
@@ -58886,7 +58931,7 @@
 },
 "v5|unamomiadivertidaelescarabajodorado|enunaburridopuebloenelquenuncapasanadaun": {
 "o": false,
-"t": 1795013394.2366917,
+"t": 1797642589.0314085,
 "y": null
 },
 "v5|unamomiadivertidalaesfingedeshkaba|enunaburridopuebloenelquenuncapasanadaun": {
