@@ -8474,6 +8474,11 @@
 "t": 1797534051.302877,
 "y": null
 },
+"v5|bosquedehielo|conunaunatormentadenieveporllegarunjoven": {
+"o": false,
+"t": 1797822888.1370554,
+"y": null
+},
 "v5|bosquedesombras|lucyynormanunaparejainglesadecidenpasarl": {
 "o": false,
 "t": 1794904283.7383034,
@@ -8847,6 +8852,11 @@
 "v5|bronson|charlesbronsonfddmichaelpetersonrengland": {
 "o": false,
 "t": 1795041780.4418244,
+"y": 2009
+},
+"v5|bronson|mdenglandsvoldeligstemandbedrekendtsomch": {
+"o": false,
+"t": 1797822908.4415915,
 "y": 2009
 },
 "v5|brooklynguns|mikkimovestobrooklyntostartoverafterhisr": {
@@ -15524,6 +15534,11 @@
 "t": 1795208674.728039,
 "y": 1954
 },
+"v5|diefarmderverfluchten|australien1865diebrderjimunddickschlieen": {
+"o": false,
+"t": 1797822877.900413,
+"y": 1957
+},
 "v5|diefaustderrebellen|einwaisenmdchenvoneinerfarmfindetliebeun": {
 "o": false,
 "t": 1796511850.7100682,
@@ -16791,7 +16806,7 @@
 },
 "v5|dreamalittledream|jasonrobardspiperlaurieogdetocoreyerfeld": {
 "o": false,
-"t": 1795093909.6242437,
+"t": 1797822908.5601804,
 "y": null
 },
 "v5|dreamgirls|withshowstoppingperformancesbyastarstudd": {
@@ -17718,6 +17733,11 @@
 "o": false,
 "t": 1795541095.2298326,
 "y": null
+},
+"v5|el24|valentintrujillojrenel24esuncabrnconmuch": {
+"o": false,
+"t": 1797822888.2053225,
+"y": 2015
 },
 "v5|elabogadodeldiablo|cesarysutomarcoquierenvengarlamuertedelp": {
 "o": false,
@@ -20206,7 +20226,7 @@
 },
 "v5|enviadodelcielo|cuandounpastordelcentrodelaciudadesreasi": {
 "o": false,
-"t": 1794943187.6213236,
+"t": 1797822887.9418247,
 "y": null
 },
 "v5|enviadosdelfuturo2|davidherdegeselnicosobrevivientedeunexpe": {
@@ -22146,7 +22166,7 @@
 },
 "v5|forbiddenworldde|aufdemplanetenxerbiaarbeiteteinegruppevo": {
 "o": false,
-"t": 1794970536.0445688,
+"t": 1797822877.6189177,
 "y": null
 },
 "v5|force10fromnavarone|agroupofalliedcommandosonamissionagainst": {
@@ -24194,6 +24214,11 @@
 "t": 1796331851.379209,
 "y": null
 },
+"v5|guncrazy|einmieserteenagerdrewbarrymoreermordetih": {
+"o": false,
+"t": 1797822877.540688,
+"y": null
+},
 "v5|gundala|elsuperhroedelcmicmsdestacadodeindonesia": {
 "o": false,
 "t": 1795231476.2934973,
@@ -24466,7 +24491,7 @@
 },
 "v5|hamburgerhill|mndenefrabravocompanystroverforenkamphvo": {
 "o": false,
-"t": 1795071205.7838912,
+"t": 1797822908.3285959,
 "y": null
 },
 "v5|hamburgerhill|onthe11thmay1969troopsofthe101stairborne": {
@@ -29756,7 +29781,7 @@
 },
 "v5|justonenightpartnertauschmitfolgen|einfrivolespartygameschlsselindieschaled": {
 "o": false,
-"t": 1794904255.950057,
+"t": 1797822877.8292313,
 "y": null
 },
 "v5|k19thewidowmaker|mientraselk19sedirigehaciaestadosunidoss": {
@@ -32016,7 +32041,7 @@
 },
 "v5|lareddecorrupcin|liamesunexconvictoqueintentarecuperarela": {
 "o": false,
-"t": 1795071172.8027868,
+"t": 1797822887.875412,
 "y": null
 },
 "v5|lareginadelleamazzoni|attiraticonlingannosullisoladelleamazzon": {
@@ -38331,7 +38356,7 @@
 },
 "v5|murdermapsmurdermapsthompsonebywaters|ediththompsonefrederickbywaterseranoinna": {
 "o": false,
-"t": 1795159540.4297347,
+"t": 1797822884.8837657,
 "y": null
 },
 "v5|murderrockdancingdeath|eierenavenprestisjefyltballettskoleinewy": {
@@ -42554,6 +42579,11 @@
 "t": 1794904000.4303796,
 "y": 2015
 },
+"v5|paytheghost|ettrettersnnensplutseligeforsvinningunde": {
+"o": false,
+"t": 1797822900.5182772,
+"y": 2015
+},
 "v5|paytheghost|hauntedbyeerieimagesandunexplainablemess": {
 "o": false,
 "t": 1797348249.0268693,
@@ -44646,7 +44676,7 @@
 },
 "v5|railwaymurdersilcorponeltunnel|percylefroymapletoneraungiovanescrittore": {
 "o": false,
-"t": 1795159540.5180624,
+"t": 1797822884.952363,
 "y": null
 },
 "v5|railwaymurderslassassinodellapolizia|inunanottedisettembredel1895duepoliziott": {
@@ -45858,6 +45888,11 @@
 "o": false,
 "t": 1796845064.4345503,
 "y": 2001
+},
+"v5|rittimwirbelwind|diecowboyswesvernundjoesindaufdemwegzuei": {
+"o": false,
+"t": 1797822877.7613904,
+"y": 1966
 },
 "v5|rituals|acrazedpsychopathwantstoplayapsychologic": {
 "o": false,
@@ -47593,6 +47628,11 @@
 "o": false,
 "t": 1794970555.5726092,
 "y": 1964
+},
+"v5|seiiellatoamicohaiincontratosacramento|questastoriadalritmoincalzanteruotaattor": {
+"o": false,
+"t": 1797822884.8167703,
+"y": 1972
 },
 "v5|seincontrisartanapregaperlatuamorte|banderivalisiscontranointornoadunacassad": {
 "o": false,
@@ -55629,6 +55669,11 @@
 "t": 1795214432.2356195,
 "y": 2012
 },
+"v5|thepitandthependulum1961|idet16rhundrederejserfrancisbarnardtilsp": {
+"o": false,
+"t": 1797822908.6231184,
+"y": null
+},
 "v5|thepitandthependulum1961|vincentpriceslowlygoescrazybecausehethin": {
 "o": false,
 "t": 1795662774.89377,
@@ -58241,7 +58286,7 @@
 },
 "v5|transmitiendonavidad|cuandosuparejaalairedecidedejarelprogram": {
 "o": false,
-"t": 1794970569.7737427,
+"t": 1797822888.063784,
 "y": null
 },
 "v5|transporter3|frankmartinisforcedtodeliverthekidnapped": {
@@ -63153,6 +63198,11 @@
 "o": false,
 "t": 1795303520.2965767,
 "y": 2017
+},
+"v5|wolfwarrior|einscharfschtzebekmpftandergrenzediesldn": {
+"o": false,
+"t": 1797822877.6865964,
+"y": 2015
 },
 "v5|wolfwarrior|scharfschtzelengfengschlietsichdenwolfwa": {
 "o": false,
