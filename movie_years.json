@@ -294,6 +294,11 @@
 "t": 1794469353.9341118,
 "y": 2011
 },
+"v5|1920dieletzteschlacht|dieschlachtvonwarschauistdieentscheidend": {
+"o": false,
+"t": 1798254347.6830072,
+"y": 2011
+},
 "v5|1942lagranofensiva|labatalladelaciudadderzhevdurantelasegun": {
 "o": false,
 "t": 1794119939.3081863,
@@ -2031,7 +2036,7 @@
 },
 "v5|afterthelethargy|journalistensararesertillenplatsdrdetsgs": {
 "o": false,
-"t": 1795231511.8754013,
+"t": 1798254361.4058418,
 "y": null
 },
 "v5|afterthelethargy|journalistsarareisertiletstedhvordetsies": {
@@ -9019,6 +9024,11 @@
 "t": 1797124704.5888364,
 "y": 1973
 },
+"v5|bruceleedertigerhetztsiealle|nachdemmordanseinerschwesternimmteinkamp": {
+"o": false,
+"t": 1798254347.6638923,
+"y": null
+},
 "v5|bruceleederunbesiegte|deramerikanerjohnhatesimkungfuzurmeister": {
 "o": false,
 "t": 1796174699.6882448,
@@ -13431,7 +13441,7 @@
 },
 "v5|darkwalker|adhalloweenvienecostruitounparcodivertim": {
 "o": false,
-"t": 1794533429.3704224,
+"t": 1798254351.3025134,
 "y": null
 },
 "v5|darlinglassdichscheiden|howardbrubakerjacklemmonwurdebefrdertund": {
@@ -14701,7 +14711,7 @@
 },
 "v5|dergendarmvomwrthersee|wenndiesonneschlftwirdeserstrichtigheiam": {
 "o": false,
-"t": 1794095324.242417,
+"t": 1798254347.768502,
 "y": null
 },
 "v5|derglcksbringerliebegibtesnichtumsonst|einvonschuldgefhlengeplagterphilanthropu": {
@@ -19604,6 +19614,11 @@
 "t": 1797218471.351098,
 "y": 1966
 },
+"v5|elrojodertter|diefamiliesorensonwirdmassakriertoffenba": {
+"o": false,
+"t": 1798254347.723753,
+"y": null
+},
 "v5|elrostroimpenetrable|traselatracoaunbancofronterizojohnnyroes": {
 "o": false,
 "t": 1795994042.7852604,
@@ -22131,7 +22146,7 @@
 },
 "v5|fistoffurysv|nrchenzhentervndertillsingamlakampsports": {
 "o": false,
-"t": 1795231511.5278425,
+"t": 1798254361.3503344,
 "y": null
 },
 "v5|fistoffury|bruceleestarsaschenzhenamartialartsprotg": {
@@ -23063,6 +23078,11 @@
 "o": false,
 "t": 1797829537.2321622,
 "y": null
+},
+"v5|fromdusktilldawn2texasbloodmoney|daengruppebankrvereflygtermodgrnsenender": {
+"o": false,
+"t": 1798254363.4725373,
+"y": 1999
 },
 "v5|fromdusktilldawn2texasbloodmoney|nrengjengbankranerermmerovergrensenvandr": {
 "o": false,
@@ -29381,7 +29401,7 @@
 },
 "v5|jesseandlesterduefratelliinunpostochiamatotrinit|jessevuolcostruirviunacasaequivocalester": {
 "o": false,
-"t": 1795238714.1152592,
+"t": 1798254351.1903737,
 "y": null
 },
 "v5|jesselniodios|latiernahistoriadelainfanciadejesucristo": {
@@ -34021,7 +34041,7 @@
 },
 "v5|lettiselvaggi|commediaallitalianaconuncastdeccezionetr": {
 "o": false,
-"t": 1794943177.912236,
+"t": 1798254351.2609565,
 "y": null
 },
 "v5|letztechancefrharry|derobdachloseharrystrehlenimmtdiepapiere": {
@@ -39269,6 +39289,11 @@
 "t": 1797038763.227065,
 "y": null
 },
+"v5|nacidoparaganar|unantiguopeluqueroconvertidoenadictoalah": {
+"o": false,
+"t": 1798254350.0083373,
+"y": 1971
+},
 "v5|nacidoparamatar|unamafiadedicadaaextorsionarpotentadosco": {
 "o": false,
 "t": 1794943187.280268,
@@ -41773,6 +41798,11 @@
 "o": false,
 "t": 1795071159.983621,
 "y": null
+},
+"v5|onlygodforgives|julianennarkosmugleribangkokskriminelleu": {
+"o": false,
+"t": 1798254363.5402281,
+"y": 2013
 },
 "v5|onlygodforgives|julianrknarksmugglareochlevergottibangko": {
 "o": false,
@@ -48798,6 +48828,11 @@
 "o": false,
 "t": 1795071152.1596682,
 "y": 1993
+},
+"v5|shadowoftheswordlaleggendadelcarnefice|nelleuropadelxvisecologliamicidinfanziam": {
+"o": false,
+"t": 1798254351.2317045,
+"y": null
 },
 "v5|shadowsinthemist|elcasodelamuertedeunjovenacausadeunagolp": {
 "o": false,
