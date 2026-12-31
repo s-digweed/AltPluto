@@ -6991,7 +6991,7 @@
 },
 "v5|batalladelosngeles|enfebrerode1942lasfuerzasestadounidenses": {
 "o": false,
-"t": 1795822032.8404572,
+"t": 1798687313.7717245,
 "y": null
 },
 "v5|batallaespaciallaarmadaataca|en2420despusdequeunarazadealiengenasypod": {
@@ -11744,6 +11744,11 @@
 "t": 1798233366.8491848,
 "y": null
 },
+"v5|clownery|emmachiusanelsuopiccolomondofattodiricor": {
+"o": false,
+"t": 1798687317.0625725,
+"y": 2020
+},
 "v5|clown|einegruppejugendlicherwirdineinemfreizei": {
 "o": false,
 "t": 1797376530.5080771,
@@ -14371,7 +14376,7 @@
 },
 "v5|decisoderisco|oficialdaintelignciamilitarcomsedeemlond": {
 "o": false,
-"t": 1793928431.2930799,
+"t": 1798687329.1771653,
 "y": null
 },
 "v5|deckthehalls|basedonthebookbybestsellingmysteryauthor": {
@@ -15019,6 +15024,11 @@
 "t": 1796353455.5728421,
 "y": null
 },
+"v5|derkampfderbrder|einefamilieungarischereinwandererwillsic": {
+"o": false,
+"t": 1798687306.9492931,
+"y": null
+},
 "v5|derkmpfermitdertodessichel|eineskrupellosegruppevonkampfknstlernkmp": {
 "o": false,
 "t": 1797931242.3092227,
@@ -15342,6 +15352,11 @@
 "v5|derweihnachtshase|daswaisenkindjuliawirdineinefamilieaufge": {
 "o": false,
 "t": 1794509536.6392941,
+"y": 2010
+},
+"v5|derweihnachtshase|eineinsamespflegekindfindetanheiligabend": {
+"o": false,
+"t": 1798687306.8315954,
 "y": 2010
 },
 "v5|derweihnachtsstern|einvermeintlichwunderttigesmdchenkmpftge": {
@@ -21759,6 +21774,11 @@
 "t": 1795230058.310318,
 "y": 1997
 },
+"v5|facesinthecrowd|millajovovichspillerannadenenestekvinded": {
+"o": false,
+"t": 1798687348.7664049,
+"y": 2011
+},
 "v5|facesplaces|directoragnesvardaandphotographermuralis": {
 "o": false,
 "t": 1795013028.4369414,
@@ -25103,6 +25123,11 @@
 "o": false,
 "t": 1795041730.9918144,
 "y": 1969
+},
+"v5|gun|utstraktbrukavvpenogenkendekriminalitetf": {
+"o": false,
+"t": 1798687337.8937087,
+"y": null
 },
 "v5|gun|vapenrelateratvldochenskenandebrottsstat": {
 "o": false,
@@ -28526,8 +28551,8 @@
 },
 "v5|infiernoenlatormenta|cuandounhuracnarrasaenfloridahaleysaleal": {
 "o": true,
-"t": 1794861388.6836405,
-"y": null
+"t": 1798687321.1431205,
+"y": 2019
 },
 "v5|infiltradoenelnorte|amediadosdelosnoventaunlealagentesecreto": {
 "o": false,
@@ -31483,6 +31508,11 @@
 "o": false,
 "t": 1794904248.6732051,
 "y": 1995
+},
+"v5|knightsofbadassdom|dreifreundebeschwrenbeimliverollenspielv": {
+"o": false,
+"t": 1798687307.0712225,
+"y": 2014
 },
 "v5|knivesout|thecircumstancessurroundingthedeathofcri": {
 "o": false,
@@ -36336,7 +36366,7 @@
 },
 "v5|lupinthe3rdvoyagetodanger|someonesentorderstoassassinatelupinwillh": {
 "o": true,
-"t": 1795165268.2937648,
+"t": 1798686062.852054,
 "y": null
 },
 "v5|lustandredemption|awomanisbeingpressuredtosellthefamilyran": {
@@ -38842,6 +38872,11 @@
 "v5|missviborg|ineinerprovinzstadtinjtlandscheintesnich": {
 "o": false,
 "t": 1798204529.866528,
+"y": 2022
+},
+"v5|misswilloughbyandthehauntedbookshop|unosviejosamigosdelafamilialepidenaunpro": {
+"o": false,
+"t": 1798687313.6826274,
 "y": 2022
 },
 "v5|misterjohnson|afrika1923dernigerianermrjohnsonisteinge": {
@@ -41676,7 +41711,7 @@
 },
 "v5|ocultoenlamemoria|trasserabandonadoporsumujerunagranestrel": {
 "o": false,
-"t": 1795647866.2546694,
+"t": 1798687313.871536,
 "y": null
 },
 "v5|oculus|awomantriestoexonerateherbrotherwhowasco": {
@@ -45064,6 +45099,11 @@
 "t": 1795647875.5428016,
 "y": 1993
 },
+"v5|posse|enusmarshaljakterikkebareprmlingerhansrg": {
+"o": false,
+"t": 1798687337.7366545,
+"y": 1993
+},
 "v5|posse|theresactiongaloreinthisoffbeatwesternth": {
 "o": false,
 "t": 1795303329.5424733,
@@ -46704,6 +46744,11 @@
 "t": 1798175074.9227192,
 "y": null
 },
+"v5|redstate|troisadolescentsvivantdanslemidwestamric": {
+"o": false,
+"t": 1798687310.1386638,
+"y": 2011
+},
 "v5|redstonecazamortal|unadolescenteestestigodelasesinatodesuhe": {
 "o": false,
 "t": 1798427576.392033,
@@ -47746,7 +47791,7 @@
 },
 "v5|romadrogatalapolizianonpuointervenire|bellamapoveraadrianaincoraggiatadallamad": {
 "o": false,
-"t": 1795071166.7685537,
+"t": 1798687316.92165,
 "y": null
 },
 "v5|romanceatresbandas|solofaltandossemanasparalabodaanitaybeki": {
@@ -55836,7 +55881,7 @@
 },
 "v5|thehauntedpalace|in1765awarlockisburnedatthestakenowacent": {
 "o": false,
-"t": 1795403817.7586863,
+"t": 1798687348.872553,
 "y": null
 },
 "v5|thehauntinghjemsgt|idenneovernaturligethrillermedhollywoods": {
@@ -65003,6 +65048,11 @@
 "o": false,
 "t": 1795150854.2650483,
 "y": 1994
+},
+"v5|wingedcreaturesilgiornodeldestino|losangelesunfollearmatodipistolacompieun": {
+"o": false,
+"t": 1798687316.8206441,
+"y": 2009
 },
 "v5|wingsoffreedomaufdenschwingenderfreiheit|ausdersichtseineschauffeurswirddiegeschi": {
 "o": false,
