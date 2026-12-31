@@ -59,5 +59,72 @@
    ],
    "renamed": []
   }
+ },
+ "2026-12-31": {
+  "de": {
+   "added": [],
+   "removed": [
+    "Scorpion",
+    "Star Trek: Discovery",
+    "Farmland TV",
+    "Die Thundermans",
+    "Pluto TV Star Trek: Picards Scharfsinn",
+    "Red Shoe Diaries",
+    "Wicked Tuna",
+    "Zoey 101",
+    "Saving Hope"
+   ],
+   "renamed": []
+  },
+  "dk": {
+   "added": [],
+   "removed": [
+    "CSI",
+    "NCIS",
+    "Andersens Julehemmelighed",
+    "NCIS: Det bedste med Tony & Ziva",
+    "NCIS: Det bedste med Gibbs"
+   ],
+   "renamed": []
+  },
+  "es": {
+   "added": [],
+   "removed": [
+    "Rally TV",
+    "Terapia con Charlie"
+   ],
+   "renamed": []
+  },
+  "fr": {
+   "added": [],
+   "removed": [
+    "Enquêtes de Choc",
+    "MacGyver",
+    "Blue Bloods",
+    "Beyblade",
+    "Dawson",
+    "Doraemon",
+    "Homicide"
+   ],
+   "renamed": []
+  },
+  "it": {
+   "added": [],
+   "removed": [
+    "Pluto TV Cinema Orientale",
+    "I Jefferson",
+    "Rally TV",
+    "South Park",
+    "Pluto TV Film Storici"
+   ],
+   "renamed": []
+  },
+  "uk": {
+   "added": [],
+   "removed": [
+    "Rally TV"
+   ],
+   "renamed": []
+  }
  }
 }
