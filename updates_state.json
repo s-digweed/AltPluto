@@ -141,9 +141,30 @@
  },
  "2027-01-01": {
   "ca": {
-   "added": [],
+   "added": [
+    "The Love Boat",
+    "Gunsmoke",
+    "Diagnosis Murder",
+    "Dynasty"
+   ],
    "removed": [
-    "Pluto TV Christmas"
+    "Pluto TV Christmas",
+    "Crackling Fireplace",
+    "Pluto TV Fantastic",
+    "The Great Christmas Light Fight presented by Places & Spaces",
+    "South Park: Kyle Collection",
+    "The X-Files",
+    "South Park: Kenny Collection",
+    "South Park: Stan Collection",
+    "Life & Legend of Wyatt Earp",
+    "Stingray Holidayscapes",
+    "South Park: Welcome to Canada!",
+    "South Park: Cartman Collection",
+    "Paw Patrol Holiday Fireplace",
+    "Festive Fireplace",
+    "South Park En Français",
+    "South Park",
+    "TV Land Sitcoms"
    ],
    "renamed": [
     [
