@@ -172,6 +172,18 @@
      "Super Channel Hearties"
     ]
    ]
+  },
+  "us": {
+   "added": [],
+   "removed": [
+    "Star Trek: The Motion Pictures",
+    "The Walking Dead en español",
+    "The X-Files",
+    "Places & Spaces",
+    "Dynasty",
+    "Star Trek en español"
+   ],
+   "renamed": []
   }
  }
 }
